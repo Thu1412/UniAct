@@ -1,0 +1,2452 @@
+[
+    {
+        "id": 1,
+        "course_id": 2,
+        "semester_id": 86,
+        "academic_year_id": 49,
+        "status": "open",
+        "status_id": 13,
+        "created_at": "2025-09-27 14:00:48",
+        "updated_at": "2025-09-27 14:00:48"
+    },
+    {
+        "id": 2,
+        "course_id": 15,
+        "semester_id": 86,
+        "academic_year_id": 49,
+        "status": "open",
+        "status_id": 13,
+        "created_at": "2025-11-16 05:13:54",
+        "updated_at": "2025-11-16 05:13:54"
+    },
+    {
+        "id": 3,
+        "course_id": 16,
+        "semester_id": 5,
+        "academic_year_id": 6,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-16 05:39:20",
+        "updated_at": "2025-11-16 05:39:20"
+    },
+    {
+        "id": 4,
+        "course_id": 17,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-16 05:40:15",
+        "updated_at": "2025-11-16 05:40:15"
+    },
+    {
+        "id": 5,
+        "course_id": 18,
+        "semester_id": 148,
+        "academic_year_id": 49,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-16 05:40:50",
+        "updated_at": "2025-11-16 05:40:50"
+    },
+    {
+        "id": 6,
+        "course_id": 19,
+        "semester_id": 148,
+        "academic_year_id": 49,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-16 05:41:03",
+        "updated_at": "2025-11-16 05:41:03"
+    },
+    {
+        "id": 7,
+        "course_id": 20,
+        "semester_id": 148,
+        "academic_year_id": 49,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-16 05:41:15",
+        "updated_at": "2025-11-16 05:41:15"
+    },
+    {
+        "id": 8,
+        "course_id": 21,
+        "semester_id": 148,
+        "academic_year_id": 49,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-16 05:41:25",
+        "updated_at": "2025-11-16 05:41:25"
+    },
+    {
+        "id": 9,
+        "course_id": 22,
+        "semester_id": 148,
+        "academic_year_id": 49,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-16 05:41:38",
+        "updated_at": "2025-11-16 05:41:38"
+    },
+    {
+        "id": 10,
+        "course_id": 23,
+        "semester_id": 148,
+        "academic_year_id": 49,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-16 05:41:48",
+        "updated_at": "2025-11-16 05:41:48"
+    },
+    {
+        "id": 11,
+        "course_id": 24,
+        "semester_id": 148,
+        "academic_year_id": 49,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-16 05:41:57",
+        "updated_at": "2025-11-16 05:41:57"
+    },
+    {
+        "id": 12,
+        "course_id": 5,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": "open",
+        "status_id": 13,
+        "created_at": "2025-11-17 14:00:32",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 13,
+        "course_id": 6,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": "open",
+        "status_id": 13,
+        "created_at": "2025-11-17 14:00:41",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 14,
+        "course_id": 8,
+        "semester_id": 86,
+        "academic_year_id": 49,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-17 14:01:26",
+        "updated_at": "2025-11-17 14:01:26"
+    },
+    {
+        "id": 15,
+        "course_id": 9,
+        "semester_id": 117,
+        "academic_year_id": 49,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-17 14:02:18",
+        "updated_at": "2025-11-17 14:02:18"
+    },
+    {
+        "id": 18,
+        "course_id": 153,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:19:32",
+        "updated_at": "2025-11-30 21:19:32"
+    },
+    {
+        "id": 19,
+        "course_id": 154,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:19:32",
+        "updated_at": "2025-11-30 21:19:32"
+    },
+    {
+        "id": 20,
+        "course_id": 155,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:19:32",
+        "updated_at": "2025-11-30 21:19:32"
+    },
+    {
+        "id": 21,
+        "course_id": 156,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 22,
+        "course_id": 157,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 23,
+        "course_id": 158,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 24,
+        "course_id": 159,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 25,
+        "course_id": 160,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 26,
+        "course_id": 161,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 27,
+        "course_id": 162,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 28,
+        "course_id": 163,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 29,
+        "course_id": 164,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 30,
+        "course_id": 165,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 31,
+        "course_id": 166,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 32,
+        "course_id": 167,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 33,
+        "course_id": 168,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 34,
+        "course_id": 169,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 35,
+        "course_id": 170,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 36,
+        "course_id": 171,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 37,
+        "course_id": 172,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 38,
+        "course_id": 183,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 39,
+        "course_id": 184,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 40,
+        "course_id": 185,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 41,
+        "course_id": 186,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 42,
+        "course_id": 187,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 43,
+        "course_id": 188,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 44,
+        "course_id": 189,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 45,
+        "course_id": 190,
+        "semester_id": 89,
+        "academic_year_id": 52,
+        "status": "open",
+        "status_id": null,
+        "created_at": "2025-11-30 21:33:45",
+        "updated_at": "2025-11-30 21:33:45"
+    },
+    {
+        "id": 96,
+        "course_id": 153,
+        "semester_id": 3,
+        "academic_year_id": 49,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 14:57:15",
+        "updated_at": "2025-11-30 14:57:49"
+    },
+    {
+        "id": 97,
+        "course_id": 154,
+        "semester_id": 3,
+        "academic_year_id": 49,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 14:57:15",
+        "updated_at": "2025-11-30 14:57:15"
+    },
+    {
+        "id": 98,
+        "course_id": 155,
+        "semester_id": 3,
+        "academic_year_id": 49,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 14:57:15",
+        "updated_at": "2025-11-30 14:57:15"
+    },
+    {
+        "id": 99,
+        "course_id": 156,
+        "semester_id": 3,
+        "academic_year_id": 49,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 14:57:15",
+        "updated_at": "2025-11-30 14:57:15"
+    },
+    {
+        "id": 100,
+        "course_id": 183,
+        "semester_id": 3,
+        "academic_year_id": 49,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 14:57:15",
+        "updated_at": "2025-11-30 14:57:15"
+    },
+    {
+        "id": 101,
+        "course_id": 184,
+        "semester_id": 3,
+        "academic_year_id": 49,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 14:57:15",
+        "updated_at": "2025-11-30 14:57:15"
+    },
+    {
+        "id": 102,
+        "course_id": 185,
+        "semester_id": 3,
+        "academic_year_id": 49,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 14:57:15",
+        "updated_at": "2025-11-30 14:57:15"
+    },
+    {
+        "id": 103,
+        "course_id": 2,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 104,
+        "course_id": 8,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 105,
+        "course_id": 9,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 106,
+        "course_id": 10,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 107,
+        "course_id": 11,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 108,
+        "course_id": 12,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 109,
+        "course_id": 13,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 110,
+        "course_id": 14,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 111,
+        "course_id": 15,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 112,
+        "course_id": 16,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 113,
+        "course_id": 17,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 114,
+        "course_id": 18,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 115,
+        "course_id": 19,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 116,
+        "course_id": 20,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 117,
+        "course_id": 21,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 118,
+        "course_id": 22,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 119,
+        "course_id": 23,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 120,
+        "course_id": 24,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 121,
+        "course_id": 25,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 122,
+        "course_id": 26,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 123,
+        "course_id": 27,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 124,
+        "course_id": 28,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 125,
+        "course_id": 29,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 126,
+        "course_id": 30,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 127,
+        "course_id": 31,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:53",
+        "updated_at": "2025-11-30 15:04:53"
+    },
+    {
+        "id": 128,
+        "course_id": 32,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 129,
+        "course_id": 33,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 130,
+        "course_id": 34,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 131,
+        "course_id": 35,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 132,
+        "course_id": 36,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 133,
+        "course_id": 37,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 134,
+        "course_id": 38,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 135,
+        "course_id": 39,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 136,
+        "course_id": 40,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 137,
+        "course_id": 41,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 138,
+        "course_id": 42,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 139,
+        "course_id": 43,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 140,
+        "course_id": 44,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 141,
+        "course_id": 45,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 142,
+        "course_id": 46,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 143,
+        "course_id": 47,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 144,
+        "course_id": 48,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 145,
+        "course_id": 49,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 146,
+        "course_id": 50,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 147,
+        "course_id": 51,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 148,
+        "course_id": 52,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 149,
+        "course_id": 53,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 150,
+        "course_id": 54,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 151,
+        "course_id": 55,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 152,
+        "course_id": 56,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 153,
+        "course_id": 57,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 154,
+        "course_id": 58,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 155,
+        "course_id": 59,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 156,
+        "course_id": 60,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 157,
+        "course_id": 61,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 158,
+        "course_id": 62,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 159,
+        "course_id": 63,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 160,
+        "course_id": 64,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 161,
+        "course_id": 65,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 162,
+        "course_id": 66,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 163,
+        "course_id": 67,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 164,
+        "course_id": 68,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 165,
+        "course_id": 69,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 166,
+        "course_id": 70,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 167,
+        "course_id": 71,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 168,
+        "course_id": 72,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 169,
+        "course_id": 73,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 170,
+        "course_id": 74,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 171,
+        "course_id": 75,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 172,
+        "course_id": 76,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 173,
+        "course_id": 77,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 174,
+        "course_id": 78,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 175,
+        "course_id": 79,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 176,
+        "course_id": 80,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 177,
+        "course_id": 81,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 178,
+        "course_id": 82,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 179,
+        "course_id": 83,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 180,
+        "course_id": 84,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 181,
+        "course_id": 85,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 182,
+        "course_id": 86,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 183,
+        "course_id": 87,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 184,
+        "course_id": 88,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 185,
+        "course_id": 89,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 186,
+        "course_id": 90,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 187,
+        "course_id": 91,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 188,
+        "course_id": 92,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 189,
+        "course_id": 93,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 190,
+        "course_id": 94,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 191,
+        "course_id": 95,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 192,
+        "course_id": 96,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 193,
+        "course_id": 97,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 194,
+        "course_id": 98,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 195,
+        "course_id": 99,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 196,
+        "course_id": 100,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 197,
+        "course_id": 101,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 198,
+        "course_id": 102,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 199,
+        "course_id": 103,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 200,
+        "course_id": 104,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 201,
+        "course_id": 105,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 202,
+        "course_id": 106,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 203,
+        "course_id": 107,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 204,
+        "course_id": 108,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 205,
+        "course_id": 109,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 206,
+        "course_id": 110,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 207,
+        "course_id": 111,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 208,
+        "course_id": 112,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 209,
+        "course_id": 113,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 210,
+        "course_id": 114,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 211,
+        "course_id": 115,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 212,
+        "course_id": 116,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 213,
+        "course_id": 117,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 214,
+        "course_id": 118,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 215,
+        "course_id": 119,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 216,
+        "course_id": 120,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 217,
+        "course_id": 121,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 218,
+        "course_id": 122,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 219,
+        "course_id": 123,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 220,
+        "course_id": 124,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 221,
+        "course_id": 125,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 222,
+        "course_id": 126,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 223,
+        "course_id": 127,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 224,
+        "course_id": 128,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 225,
+        "course_id": 129,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 226,
+        "course_id": 130,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 227,
+        "course_id": 131,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 228,
+        "course_id": 132,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 229,
+        "course_id": 133,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 230,
+        "course_id": 134,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 231,
+        "course_id": 135,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 232,
+        "course_id": 136,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 233,
+        "course_id": 137,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 234,
+        "course_id": 138,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 235,
+        "course_id": 139,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 236,
+        "course_id": 140,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 237,
+        "course_id": 141,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 238,
+        "course_id": 142,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 239,
+        "course_id": 143,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 240,
+        "course_id": 144,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 241,
+        "course_id": 145,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 242,
+        "course_id": 146,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 243,
+        "course_id": 147,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 244,
+        "course_id": 148,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 245,
+        "course_id": 149,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 246,
+        "course_id": 150,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 247,
+        "course_id": 151,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:05:29"
+    },
+    {
+        "id": 248,
+        "course_id": 152,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-11-30 15:04:54",
+        "updated_at": "2025-11-30 15:04:54"
+    },
+    {
+        "id": 249,
+        "course_id": 183,
+        "semester_id": 117,
+        "academic_year_id": 49,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:13:36",
+        "updated_at": "2025-12-02 14:13:36"
+    },
+    {
+        "id": 250,
+        "course_id": 184,
+        "semester_id": 117,
+        "academic_year_id": 49,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:13:36",
+        "updated_at": "2025-12-02 14:13:36"
+    },
+    {
+        "id": 251,
+        "course_id": 185,
+        "semester_id": 117,
+        "academic_year_id": 49,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:13:36",
+        "updated_at": "2025-12-02 14:13:36"
+    },
+    {
+        "id": 252,
+        "course_id": 183,
+        "semester_id": 86,
+        "academic_year_id": 49,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:13:52",
+        "updated_at": "2025-12-02 14:13:52"
+    },
+    {
+        "id": 253,
+        "course_id": 184,
+        "semester_id": 86,
+        "academic_year_id": 49,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:13:52",
+        "updated_at": "2025-12-02 14:13:52"
+    },
+    {
+        "id": 254,
+        "course_id": 185,
+        "semester_id": 86,
+        "academic_year_id": 49,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:13:52",
+        "updated_at": "2025-12-02 14:13:52"
+    },
+    {
+        "id": 255,
+        "course_id": 183,
+        "semester_id": 148,
+        "academic_year_id": 49,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:14:00",
+        "updated_at": "2025-12-02 14:14:00"
+    },
+    {
+        "id": 256,
+        "course_id": 184,
+        "semester_id": 148,
+        "academic_year_id": 49,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:14:00",
+        "updated_at": "2025-12-02 14:14:00"
+    },
+    {
+        "id": 257,
+        "course_id": 185,
+        "semester_id": 148,
+        "academic_year_id": 49,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:14:00",
+        "updated_at": "2025-12-02 14:14:00"
+    },
+    {
+        "id": 258,
+        "course_id": 161,
+        "semester_id": 3,
+        "academic_year_id": 4,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:14:31",
+        "updated_at": "2025-12-02 14:14:31"
+    },
+    {
+        "id": 259,
+        "course_id": 162,
+        "semester_id": 3,
+        "academic_year_id": 4,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:14:31",
+        "updated_at": "2025-12-02 14:14:31"
+    },
+    {
+        "id": 260,
+        "course_id": 163,
+        "semester_id": 3,
+        "academic_year_id": 4,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:14:31",
+        "updated_at": "2025-12-02 14:14:31"
+    },
+    {
+        "id": 261,
+        "course_id": 164,
+        "semester_id": 3,
+        "academic_year_id": 4,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:14:31",
+        "updated_at": "2025-12-02 14:14:31"
+    },
+    {
+        "id": 262,
+        "course_id": 165,
+        "semester_id": 3,
+        "academic_year_id": 4,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:14:31",
+        "updated_at": "2025-12-02 14:14:31"
+    },
+    {
+        "id": 263,
+        "course_id": 166,
+        "semester_id": 3,
+        "academic_year_id": 4,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:14:31",
+        "updated_at": "2025-12-02 14:14:31"
+    },
+    {
+        "id": 264,
+        "course_id": 167,
+        "semester_id": 3,
+        "academic_year_id": 4,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:14:31",
+        "updated_at": "2025-12-02 14:14:31"
+    },
+    {
+        "id": 265,
+        "course_id": 168,
+        "semester_id": 3,
+        "academic_year_id": 4,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:14:31",
+        "updated_at": "2025-12-02 14:14:31"
+    },
+    {
+        "id": 266,
+        "course_id": 186,
+        "semester_id": 3,
+        "academic_year_id": 4,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:14:31",
+        "updated_at": "2025-12-02 14:14:31"
+    },
+    {
+        "id": 267,
+        "course_id": 187,
+        "semester_id": 3,
+        "academic_year_id": 4,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:14:31",
+        "updated_at": "2025-12-02 14:14:31"
+    },
+    {
+        "id": 268,
+        "course_id": 188,
+        "semester_id": 3,
+        "academic_year_id": 4,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:14:31",
+        "updated_at": "2025-12-02 14:14:31"
+    },
+    {
+        "id": 269,
+        "course_id": 189,
+        "semester_id": 3,
+        "academic_year_id": 4,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:14:31",
+        "updated_at": "2025-12-02 14:14:31"
+    },
+    {
+        "id": 270,
+        "course_id": 190,
+        "semester_id": 3,
+        "academic_year_id": 4,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-02 14:14:31",
+        "updated_at": "2025-12-02 14:14:31"
+    },
+    {
+        "id": 271,
+        "course_id": 153,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-03 23:06:05",
+        "updated_at": "2025-12-03 23:06:05"
+    },
+    {
+        "id": 272,
+        "course_id": 154,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-12-03 23:06:05",
+        "updated_at": "2025-12-03 23:06:05"
+    },
+    {
+        "id": 273,
+        "course_id": 155,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-12-03 23:06:05",
+        "updated_at": "2025-12-03 23:06:05"
+    },
+    {
+        "id": 274,
+        "course_id": 156,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-12-03 23:06:05",
+        "updated_at": "2025-12-03 23:06:05"
+    },
+    {
+        "id": 275,
+        "course_id": 157,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-12-03 23:06:05",
+        "updated_at": "2025-12-03 23:06:05"
+    },
+    {
+        "id": 276,
+        "course_id": 158,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-12-03 23:06:05",
+        "updated_at": "2025-12-03 23:06:05"
+    },
+    {
+        "id": 277,
+        "course_id": 159,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-12-03 23:06:05",
+        "updated_at": "2025-12-03 23:06:05"
+    },
+    {
+        "id": 278,
+        "course_id": 160,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-12-03 23:06:05",
+        "updated_at": "2025-12-03 23:06:05"
+    },
+    {
+        "id": 279,
+        "course_id": 169,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-12-03 23:06:05",
+        "updated_at": "2025-12-03 23:06:05"
+    },
+    {
+        "id": 280,
+        "course_id": 170,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-12-03 23:06:05",
+        "updated_at": "2025-12-03 23:06:05"
+    },
+    {
+        "id": 281,
+        "course_id": 171,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-12-03 23:06:06",
+        "updated_at": "2025-12-03 23:06:06"
+    },
+    {
+        "id": 282,
+        "course_id": 172,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-12-03 23:06:06",
+        "updated_at": "2025-12-03 23:06:06"
+    },
+    {
+        "id": 283,
+        "course_id": 153,
+        "semester_id": 155,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-12 00:26:33",
+        "updated_at": "2025-12-12 00:26:33"
+    },
+    {
+        "id": 284,
+        "course_id": 154,
+        "semester_id": 155,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-12 00:26:33",
+        "updated_at": "2025-12-12 00:26:33"
+    },
+    {
+        "id": 285,
+        "course_id": 155,
+        "semester_id": 155,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-12 00:26:33",
+        "updated_at": "2025-12-12 00:26:33"
+    },
+    {
+        "id": 286,
+        "course_id": 156,
+        "semester_id": 155,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-12 00:26:33",
+        "updated_at": "2025-12-12 00:26:33"
+    },
+    {
+        "id": 287,
+        "course_id": 157,
+        "semester_id": 155,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-12 00:26:33",
+        "updated_at": "2025-12-12 00:26:33"
+    },
+    {
+        "id": 288,
+        "course_id": 158,
+        "semester_id": 155,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-12 00:26:33",
+        "updated_at": "2025-12-12 00:26:33"
+    },
+    {
+        "id": 289,
+        "course_id": 159,
+        "semester_id": 155,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-12-12 00:26:33",
+        "updated_at": "2025-12-12 00:26:33"
+    },
+    {
+        "id": 290,
+        "course_id": 160,
+        "semester_id": 155,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-12-12 00:26:33",
+        "updated_at": "2025-12-12 00:26:33"
+    },
+    {
+        "id": 291,
+        "course_id": 169,
+        "semester_id": 155,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-12-12 00:26:33",
+        "updated_at": "2025-12-12 00:26:33"
+    },
+    {
+        "id": 292,
+        "course_id": 170,
+        "semester_id": 155,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-12-12 00:26:33",
+        "updated_at": "2025-12-12 00:26:33"
+    },
+    {
+        "id": 293,
+        "course_id": 171,
+        "semester_id": 155,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-12-12 00:26:33",
+        "updated_at": "2025-12-12 00:26:33"
+    },
+    {
+        "id": 294,
+        "course_id": 172,
+        "semester_id": 155,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 14,
+        "created_at": "2025-12-12 00:26:33",
+        "updated_at": "2025-12-12 00:26:33"
+    },
+    {
+        "id": 295,
+        "course_id": 183,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-14 16:05:05",
+        "updated_at": "2025-12-14 16:05:11"
+    },
+    {
+        "id": 296,
+        "course_id": 184,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-14 16:05:05",
+        "updated_at": "2025-12-14 16:05:11"
+    },
+    {
+        "id": 297,
+        "course_id": 185,
+        "semester_id": 153,
+        "academic_year_id": 53,
+        "status": null,
+        "status_id": 13,
+        "created_at": "2025-12-14 16:05:05",
+        "updated_at": "2025-12-14 16:05:11"
+    }
+]

@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "department_id": 2,
+        "academic_year_id": 53,
+        "semester_id": 153,
+        "meeting_date": "2025-12-25 08:00:00",
+        "title": "CUỐI NĂM",
+        "content_summary": null,
+        "participants": null,
+        "minutes_file": null,
+        "status_id": null,
+        "created_at": "2025-12-15 02:35:43",
+        "updated_at": "2025-12-15 02:35:43"
+    }
+]

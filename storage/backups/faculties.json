@@ -1,0 +1,282 @@
+[
+    {
+        "id": 1,
+        "faculty_name": "Ngôn Ngữ",
+        "university_id": 3,
+        "status_id": 0,
+        "created_at": "2025-08-24 00:00:00",
+        "updated_at": "2025-08-24 00:00:00"
+    },
+    {
+        "id": 2,
+        "faculty_name": "Công Nghiệp Văn Hóa",
+        "university_id": 4,
+        "status_id": 1,
+        "created_at": "2025-08-24 00:00:00",
+        "updated_at": "2025-08-24 00:00:00"
+    },
+    {
+        "id": 3,
+        "faculty_name": "Kinh Tế Tài Chính",
+        "university_id": 4,
+        "status_id": 1,
+        "created_at": "2025-08-24 00:00:00",
+        "updated_at": "2025-08-24 00:00:00"
+    },
+    {
+        "id": 4,
+        "faculty_name": "Du Lịch",
+        "university_id": 4,
+        "status_id": 1,
+        "created_at": "2025-08-24 00:00:00",
+        "updated_at": "2025-08-24 00:00:00"
+    },
+    {
+        "id": 5,
+        "faculty_name": "Khoa Công Nghệ Thông Tin & Chuyển Đổi Số",
+        "university_id": 2,
+        "status_id": 1,
+        "created_at": "2025-08-26 00:00:00",
+        "updated_at": "2025-09-20 00:00:00"
+    },
+    {
+        "id": 6,
+        "faculty_name": "Khoa Kinh Doanh",
+        "university_id": 1,
+        "status_id": 1,
+        "created_at": "2025-08-29 00:00:00",
+        "updated_at": "2025-08-29 00:00:00"
+    },
+    {
+        "id": 7,
+        "faculty_name": "Khoa Luật",
+        "university_id": 2,
+        "status_id": 1,
+        "created_at": "2025-08-30 00:00:00",
+        "updated_at": "2025-09-01 00:00:00"
+    },
+    {
+        "id": 8,
+        "faculty_name": "Khoa Công nghệ Thông tin",
+        "university_id": 1,
+        "status_id": 1,
+        "created_at": "2025-08-24 00:00:00",
+        "updated_at": "2025-08-24 00:00:00"
+    },
+    {
+        "id": 9,
+        "faculty_name": "Khoa Cơ khí",
+        "university_id": 1,
+        "status_id": 1,
+        "created_at": "2025-08-24 00:00:00",
+        "updated_at": "2025-08-24 00:00:00"
+    },
+    {
+        "id": 10,
+        "faculty_name": "Khoa Kinh tế",
+        "university_id": 2,
+        "status_id": 1,
+        "created_at": "2025-08-24 00:00:00",
+        "updated_at": "2025-08-24 00:00:00"
+    },
+    {
+        "id": 11,
+        "faculty_name": "Khoa Kỹ thuật Điện tử",
+        "university_id": 2,
+        "status_id": 1,
+        "created_at": "2025-08-24 00:00:00",
+        "updated_at": "2025-08-24 00:00:00"
+    },
+    {
+        "id": 12,
+        "faculty_name": "Quản trị Kinh doanh",
+        "university_id": 3,
+        "status_id": 1,
+        "created_at": "2025-08-24 00:00:00",
+        "updated_at": "2025-08-24 00:00:00"
+    },
+    {
+        "id": 13,
+        "faculty_name": "Công nghệ Sinh học",
+        "university_id": 3,
+        "status_id": 1,
+        "created_at": "2025-08-24 00:00:00",
+        "updated_at": "2025-08-24 00:00:00"
+    },
+    {
+        "id": 14,
+        "faculty_name": "Khoa Ngoại ngữ",
+        "university_id": 4,
+        "status_id": 1,
+        "created_at": "2025-08-24 00:00:00",
+        "updated_at": "2025-08-24 00:00:00"
+    },
+    {
+        "id": 15,
+        "faculty_name": "Khoa Luật",
+        "university_id": 4,
+        "status_id": 1,
+        "created_at": "2025-08-24 00:00:00",
+        "updated_at": "2025-08-24 00:00:00"
+    },
+    {
+        "id": 16,
+        "faculty_name": "Khoa Nông nghiệp",
+        "university_id": 5,
+        "status_id": 1,
+        "created_at": "2025-08-24 00:00:00",
+        "updated_at": "2025-08-24 00:00:00"
+    },
+    {
+        "id": 17,
+        "faculty_name": "Khoa Y Dược",
+        "university_id": 5,
+        "status_id": 1,
+        "created_at": "2025-08-24 00:00:00",
+        "updated_at": "2025-08-24 00:00:00"
+    },
+    {
+        "id": 18,
+        "faculty_name": "Công Nghệ Thông Tin",
+        "university_id": 4,
+        "status_id": 1,
+        "created_at": "2025-08-24 00:00:00",
+        "updated_at": "2025-08-24 00:00:00"
+    },
+    {
+        "id": 19,
+        "faculty_name": "Khoa Du Lịch & Khách Sạn",
+        "university_id": 2,
+        "status_id": 1,
+        "created_at": "2025-08-31 00:00:00",
+        "updated_at": "2025-09-20 00:00:00"
+    },
+    {
+        "id": 20,
+        "faculty_name": "Chuyển ĐổI Số",
+        "university_id": 4,
+        "status_id": 1,
+        "created_at": "2025-08-24 00:00:00",
+        "updated_at": "2025-08-24 00:00:00"
+    },
+    {
+        "id": 21,
+        "faculty_name": "Kiến Trúc",
+        "university_id": 4,
+        "status_id": 1,
+        "created_at": "2025-08-24 00:00:00",
+        "updated_at": "2025-08-24 00:00:00"
+    },
+    {
+        "id": 22,
+        "faculty_name": "Kỹ thuật - Công Nghệ",
+        "university_id": 3,
+        "status_id": 1,
+        "created_at": "2025-08-24 00:00:00",
+        "updated_at": "2025-08-24 00:00:00"
+    },
+    {
+        "id": 23,
+        "faculty_name": "Khoa Xây Dựng",
+        "university_id": 2,
+        "status_id": 1,
+        "created_at": "2025-09-01 00:00:00",
+        "updated_at": "2025-09-20 00:00:00"
+    },
+    {
+        "id": 24,
+        "faculty_name": "Khoa Sư phạm",
+        "university_id": 2,
+        "status_id": 1,
+        "created_at": "2025-09-23 00:00:00",
+        "updated_at": "2025-09-23 00:00:00"
+    },
+    {
+        "id": 25,
+        "faculty_name": "Khoa Công nghệ và Phát triển bền vững",
+        "university_id": 2,
+        "status_id": 1,
+        "created_at": "2025-09-23 00:00:00",
+        "updated_at": "2025-09-23 00:00:00"
+    },
+    {
+        "id": 26,
+        "faculty_name": "Khoa Tâm lý học",
+        "university_id": 2,
+        "status_id": 1,
+        "created_at": "2025-09-23 00:00:00",
+        "updated_at": "2025-09-23 00:00:00"
+    },
+    {
+        "id": 27,
+        "faculty_name": "Khoa Kiến trúc – Xây dựng – Giao thông",
+        "university_id": 2,
+        "status_id": 1,
+        "created_at": "2025-09-23 00:00:00",
+        "updated_at": "2025-09-23 00:00:00"
+    },
+    {
+        "id": 28,
+        "faculty_name": "Khoa Nghệ thuật",
+        "university_id": 2,
+        "status_id": 1,
+        "created_at": "2025-09-23 00:00:00",
+        "updated_at": "2025-09-23 00:00:00"
+    },
+    {
+        "id": 29,
+        "faculty_name": "Khoa Du Lich",
+        "university_id": 2,
+        "status_id": 1,
+        "created_at": "2025-09-23 00:00:00",
+        "updated_at": "2025-09-23 00:00:00"
+    },
+    {
+        "id": 30,
+        "faculty_name": "Khoa Ngoại ngữ",
+        "university_id": 2,
+        "status_id": 1,
+        "created_at": "2025-09-23 00:00:00",
+        "updated_at": "2025-09-23 00:00:00"
+    },
+    {
+        "id": 31,
+        "faculty_name": "Khoa Quản lý tài chính",
+        "university_id": 2,
+        "status_id": 1,
+        "created_at": "2025-12-11 23:52:56",
+        "updated_at": "2025-12-11 23:52:56"
+    },
+    {
+        "id": 32,
+        "faculty_name": "Khoa đào tạo nghệ thuật",
+        "university_id": 2,
+        "status_id": 1,
+        "created_at": "2025-12-12 00:06:36",
+        "updated_at": "2025-12-12 00:06:36"
+    },
+    {
+        "id": 33,
+        "faculty_name": "Y Dược",
+        "university_id": 2,
+        "status_id": 1,
+        "created_at": "2025-12-14 03:00:14",
+        "updated_at": "2025-12-14 03:00:14"
+    },
+    {
+        "id": 34,
+        "faculty_name": "Công nghệ xanh và bền vữ",
+        "university_id": 2,
+        "status_id": 1,
+        "created_at": "2025-12-14 03:00:24",
+        "updated_at": "2025-12-14 03:00:24"
+    },
+    {
+        "id": 35,
+        "faculty_name": "Công nghiệp văn hóa",
+        "university_id": 2,
+        "status_id": 1,
+        "created_at": "2025-12-14 03:00:33",
+        "updated_at": "2025-12-14 03:00:33"
+    }
+]

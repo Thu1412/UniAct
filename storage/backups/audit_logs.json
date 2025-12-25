@@ -1,0 +1,2918 @@
+[
+    {
+        "id": 1,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 204,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb H\\u1ed3ng\",\"degree\":\"TS\",\"phone\":\"0369942982\",\"email\":\"hongnt.ktcn@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC17\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":204}"
+    },
+    {
+        "id": 2,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 205,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Ho\\u00e0ng M\\u1ea1nh H\\u00e0\",\"degree\":\"TS\",\"phone\":\"0989127583\",\"email\":\"hahm@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC18\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":205}"
+    },
+    {
+        "id": 3,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 206,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Danh Minh Tr\\u00ed\",\"degree\":\"ThS\",\"phone\":\"0902147516\",\"email\":\"trindm@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC19\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":206}"
+    },
+    {
+        "id": 4,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 207,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"L\\u00ea T\\u1eeb Minh Tr\\u00ed\",\"degree\":\"ThS\",\"phone\":\"0909050688\",\"email\":\"triltm@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC20\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":207}"
+    },
+    {
+        "id": 5,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 208,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Ng\\u00f4 Th\\u1ecb Ng\\u1ecdc D\\u1ecbu\",\"degree\":\"ThS\",\"phone\":\"0794849886\",\"email\":\"diuntn@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC21\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":208}"
+    },
+    {
+        "id": 6,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 209,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"B\\u00f9i S\\u1ef9 V\\u01b0\\u01a1ng\",\"degree\":\"ThS\",\"phone\":\"0909412000\",\"email\":\"vuongbs@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC22\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":209}"
+    },
+    {
+        "id": 7,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 210,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ebf B\\u1ea3o\",\"degree\":\"ThS\",\"phone\":\"0937068474\",\"email\":\"baont@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC23\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":210}"
+    },
+    {
+        "id": 8,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 211,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Ng\\u1ecdc Th\\u1eadn\",\"degree\":\"ThS\",\"phone\":\"0941939448\",\"email\":\"thannn@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC24\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":211}"
+    },
+    {
+        "id": 9,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 212,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n \\u0110\\u00ecnh Th\\u1ecd\",\"degree\":\"ThS\",\"phone\":\"0378868285\",\"email\":\"thond@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC25\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":212}"
+    },
+    {
+        "id": 10,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 213,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Cao Thanh Xu\\u00e2n\",\"degree\":\"ThS\",\"phone\":\"0972457007\",\"email\":\"xuanct@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC26\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":213}"
+    },
+    {
+        "id": 11,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 214,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"V\\u00f5 Minh Ti\\u1ebfn\",\"degree\":\"ThS\",\"phone\":\"0356040656\",\"email\":\"tienvm.tg@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC27\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":214}"
+    },
+    {
+        "id": 12,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 215,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"T\\u00f4 V\\u0129nh B\\u1ea3o\",\"degree\":\"ThS\",\"phone\":\"0933223508\",\"email\":\"baotv@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC28\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":215}"
+    },
+    {
+        "id": 13,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 216,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u00e0nh Ph\\u01b0\\u01a1ng\",\"degree\":\"ThS\",\"phone\":\"0983830895\",\"email\":\"phuongnt@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC29\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":216}"
+    },
+    {
+        "id": 14,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 217,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Tr\\u1ecbnh Tr\\u1ecdng Th\\u00e0nh\",\"degree\":\"ThS\",\"phone\":\"0362733555\",\"email\":\"thanhtt@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC30\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":217}"
+    },
+    {
+        "id": 15,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 218,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Cao Ho\\u00e0i Ph\\u01b0\\u01a1ng\",\"degree\":\"ThS\",\"phone\":\"0977403650\",\"email\":\"phuongnch@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC31\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":218}"
+    },
+    {
+        "id": 16,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 219,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Th\\u1ee7y\",\"degree\":\"ThS\",\"phone\":\"0388906377\",\"email\":\"thuynt1982@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC32\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":219}"
+    },
+    {
+        "id": 17,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 220,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n Thu H\\u01b0\\u01a1ng\",\"degree\":\"ThS\",\"phone\":\"0972420331\",\"email\":\"huongtt@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC33\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":220}"
+    },
+    {
+        "id": 18,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 221,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"H\\u1ed3 \\u0110\\u1eafc H\\u01b0ng\",\"degree\":\"ThS\",\"phone\":\"0908558714\",\"email\":\"hunghd@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC34\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":221}"
+    },
+    {
+        "id": 19,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 222,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"B\\u00f9i Thanh Khi\\u1ebft\",\"degree\":\"TS\",\"phone\":\"0934003777\",\"email\":\"khietbt@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC35\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":222}"
+    },
+    {
+        "id": 20,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 223,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u00e0nh Trung\",\"degree\":\"ThS\",\"phone\":\"0901265044\",\"email\":\"trungnt@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC36\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":223}"
+    },
+    {
+        "id": 21,
+        "user_id": 3,
+        "table_name": "departments",
+        "action": "create",
+        "entity_id": 28,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"department_name\":\"M\\u1ea1ng v\\u00e0 An to\\u00e0n th\\u00f4ng tin\",\"department_code\":\"MANGVAANTO\",\"faculty_id\":5,\"status_id\":1,\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":28}"
+    },
+    {
+        "id": 22,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 224,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Ng\\u00f4 H\\u1ed3ng Minh\",\"degree\":\"ThS\",\"phone\":\"0909533803\",\"email\":\"minhnh@tdmu.edu.vn\",\"department_id\":28,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC37\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":224}"
+    },
+    {
+        "id": 23,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 225,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n T\\u1ea5n L\\u1ed9c\",\"degree\":\"ThS\",\"phone\":\"0914290456\",\"email\":\"locnt@tdmu.edu.vn\",\"department_id\":28,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC38\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":225}"
+    },
+    {
+        "id": 24,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 226,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n \\u0110\\u1ee9c Ho\\u00e0n\",\"degree\":\"ThS\",\"phone\":\"0908296065\",\"email\":\"hoantd@tdmu.edu.vn\",\"department_id\":28,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC39\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":226}"
+    },
+    {
+        "id": 25,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 227,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"H\\u1ed3 Ng\\u1ecdc Gi\\u00e0u\",\"degree\":\"ThS\",\"phone\":\"0932004855\",\"email\":\"giauhn.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC040\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":227}"
+    },
+    {
+        "id": 26,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 228,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n Th\\u1ecb Qu\\u1ef3nh Nga\",\"degree\":\"ThS\",\"phone\":\"0336773815\",\"email\":\"ngattq.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC041\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":228}"
+    },
+    {
+        "id": 27,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 229,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Ph\\u1ea1m Nguy\\u1ec5n H\\u1eefu Thi\\u1ec7n\",\"degree\":\"ThS\",\"phone\":\"0346714040\",\"email\":\"thienpnh.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC042\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":229}"
+    },
+    {
+        "id": 28,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 230,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"L\\u00ea Thanh Phong\",\"degree\":\"ThS\",\"phone\":\"0347501075\",\"email\":\"phonglt.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC043\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":230}"
+    },
+    {
+        "id": 29,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 231,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"D\\u01b0\\u01a1ng Ph\\u1ea1m Ng\\u1ecdc Di\\u1ec5m\",\"degree\":\"ThS\",\"phone\":\"0343840070\",\"email\":\"ngocdiemduong9999@gmail.com\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC044\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":231}"
+    },
+    {
+        "id": 30,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 232,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Xu\\u00e2n C\\u01b0\\u1eddng\",\"degree\":\"ThS\",\"phone\":\"0382453914\",\"email\":\"cuongnx.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC045\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":232}"
+    },
+    {
+        "id": 31,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 233,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Ho\\u00e0ng S\\u1ef9\",\"degree\":\"TS\",\"phone\":\"0908755454\",\"email\":\"nguyenhoangsy@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC046\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":233}"
+    },
+    {
+        "id": 32,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 234,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Dai Nguy\\u00ean Thi\\u1ec7n\",\"degree\":\"ThS\",\"phone\":\"0909319267\",\"email\":\"thiendm.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC047\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":234}"
+    },
+    {
+        "id": 33,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 235,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"L\\u00ea Th\\u1ecb Thu\\u1ef3 Trang\",\"degree\":\"ThS\",\"phone\":\"0857373577\",\"email\":\"trangltt.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC048\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":235}"
+    },
+    {
+        "id": 34,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 236,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb B\\u00edch Ng\\u1ecdc\",\"degree\":\"ThS\",\"phone\":\"0975207638\",\"email\":null,\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC049\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":236}"
+    },
+    {
+        "id": 35,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 237,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n Duy Th\\u1ea3o Minh\",\"degree\":\"ThS\",\"phone\":\"0915156466\",\"email\":\"minhtdt.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC050\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":237}"
+    },
+    {
+        "id": 36,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 238,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Thu\\u00fd An\",\"degree\":\"ThS\",\"phone\":\"0976057047\",\"email\":\"anntt.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC051\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":238}"
+    },
+    {
+        "id": 37,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 239,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Minh L\\u1ee3i\",\"degree\":\"ThS\",\"phone\":\"0968962439\",\"email\":null,\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC052\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":239}"
+    },
+    {
+        "id": 38,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 240,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n Th\\u00f4ng Minh\",\"degree\":\"ThS\",\"phone\":\"0986792280\",\"email\":\"minhtt.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC053\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":240}"
+    },
+    {
+        "id": 39,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 241,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n B\\u00ecnh Minh\",\"degree\":\"ThS\",\"phone\":\"0918449749\",\"email\":null,\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC054\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":241}"
+    },
+    {
+        "id": 40,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 242,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"H\\u1ee9a C\\u1ea9m H\\u00e0o\",\"degree\":\"TS\",\"phone\":\"0932783193\",\"email\":null,\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC055\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":242}"
+    },
+    {
+        "id": 41,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 243,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n Ph\\u01b0\\u1edbc \\u0110\\u1ee9c\",\"degree\":\"ThS\",\"phone\":\"0856940246\",\"email\":\"ductp.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC056\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":243}"
+    },
+    {
+        "id": 42,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 244,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Anh T\\u00fa\",\"degree\":\"ThS\",\"phone\":\"0902880088\",\"email\":\"tuna.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC057\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":244}"
+    },
+    {
+        "id": 43,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 245,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Minh Thi\\u1ec7n\",\"degree\":\"ThS\",\"phone\":\"0848334333\",\"email\":null,\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC058\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":245}"
+    },
+    {
+        "id": 44,
+        "user_id": 3,
+        "table_name": "departments",
+        "action": "create",
+        "entity_id": 29,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"department_name\":\"Ti\\u1ebfng Anh\",\"department_code\":\"TIENGANH\",\"faculty_id\":5,\"status_id\":1,\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":29}"
+    },
+    {
+        "id": 45,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 246,
+        "logged_at": "2025-09-10 17:54:53",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n H\\u1ed3ng Minh\",\"degree\":\"ThS\",\"phone\":\"098495855\",\"email\":\"nghminh@tdmu.edu.vn\",\"department_id\":29,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC059\",\"updated_at\":\"2025-09-10 17:54:53\",\"created_at\":\"2025-09-10 17:54:53\",\"id\":246}"
+    },
+    {
+        "id": 46,
+        "user_id": 3,
+        "table_name": "universities",
+        "action": "update",
+        "entity_id": 2,
+        "logged_at": "2025-09-18 06:36:11",
+        "changes_json": "{\"logo\":\"logos\\\/1758177371_1757944681_thudaumot.png\",\"updated_at\":\"2025-09-18 06:36:11\"}"
+    },
+    {
+        "id": 47,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 1,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Hu\\u1ef3nh Nguy\\u1ec5n Th\\u00e0nh Lu\\u00e2n\",\"degree\":\"TS\",\"phone\":\"0777833681\",\"email\":\"luanhnt@tdmu.edu.vn\",\"department_id\":2,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC01\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":1}"
+    },
+    {
+        "id": 48,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 2,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"D\\u01b0\\u01a1ng Th\\u1ecb Kim Chi\",\"degree\":\"TS\",\"phone\":\"0918938064\",\"email\":\"chidtk@tdmu.edu.vn\",\"department_id\":2,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC02\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":2}"
+    },
+    {
+        "id": 49,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 3,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Trung V\\u0169\",\"degree\":\"ThS\",\"phone\":\"0946462882\",\"email\":\"vunt@tdmu.edu.vn\",\"department_id\":2,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC03\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":3}"
+    },
+    {
+        "id": 50,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 4,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n V\\u0103n H\\u1eefu\",\"degree\":\"ThS\",\"phone\":\"0913131732\",\"email\":\"huutv@tdmu.edu.vn\",\"department_id\":2,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC04\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":4}"
+    },
+    {
+        "id": 51,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 5,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"H\\u1ed3 Ng\\u1ecdc Trung Ki\\u00ean\",\"degree\":\"ThS\",\"phone\":\"0977797378\",\"email\":\"kienhnt@tdmu.edu.vn\",\"department_id\":2,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC05\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":5}"
+    },
+    {
+        "id": 52,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 6,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"V\\u00f5 Qu\\u1ed1c L\\u01b0\\u01a1ng\",\"degree\":\"ThS\",\"phone\":\"0988936592\",\"email\":\"luongvq@tdmu.edu.vn\",\"department_id\":2,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC06\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":6}"
+    },
+    {
+        "id": 53,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 7,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"V\\u0169 V\\u0103n Nam\",\"degree\":\"ThS\",\"phone\":\"0912279166\",\"email\":\"namvv@tdmu.edu.vn\",\"department_id\":2,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC07\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":7}"
+    },
+    {
+        "id": 54,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 8,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Trung Ki\\u1ec7t\",\"degree\":\"ThS\",\"phone\":\"0847754828\",\"email\":\"kietnt@tdmu.edu.vn\",\"department_id\":2,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC08\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":8}"
+    },
+    {
+        "id": 55,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 9,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n H\\u1eefu V\\u0129nh\",\"degree\":\"ThS\",\"phone\":\"0908202983\",\"email\":\"vinhnh@tdmu.edu.vn\",\"department_id\":2,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC09\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":9}"
+    },
+    {
+        "id": 56,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 10,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Kim Duy\",\"degree\":\"ThS\",\"phone\":\"0936524082\",\"email\":\"duynk@tdmu.edu.vn\",\"department_id\":2,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC10\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":10}"
+    },
+    {
+        "id": 57,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 11,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n B\\u00e1 Minh S\\u01a1n\",\"degree\":\"ThS\",\"phone\":\"0918309379\",\"email\":\"sontbm@tdmu.edu.vn\",\"department_id\":2,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC11\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":11}"
+    },
+    {
+        "id": 58,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 12,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Anh Kha\",\"degree\":\"ThS\",\"phone\":\"0907554070\",\"email\":\"khana@tdmu.edu.vn\",\"department_id\":2,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC12\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":12}"
+    },
+    {
+        "id": 59,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 13,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"V\\u00f5 Th\\u1ecb Di\\u1ec5m H\\u01b0\\u01a1ng\",\"degree\":\"ThS\",\"phone\":\"0938481785\",\"email\":\"huongvtd@tdmu.edu.vn\",\"department_id\":2,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC13\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":13}"
+    },
+    {
+        "id": 60,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 14,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n H\\u1eefu Du\\u1eadt\",\"degree\":\"ThS\",\"phone\":\"0908562953\",\"email\":\"duatth@tdmu.edu.vn\",\"department_id\":2,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC14\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":14}"
+    },
+    {
+        "id": 61,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 15,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"L\\u00ea Minh Ti\\u1ebfn\",\"degree\":\"ThS\",\"phone\":\"0797793969\",\"email\":\"tienlm@tdmu.edu.vn\",\"department_id\":2,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC15\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":15}"
+    },
+    {
+        "id": 62,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 16,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"V\\u00f5 V\\u0103n L\\u00ean\",\"degree\":\"ThS\",\"phone\":\"0393455939\",\"email\":\"lenvv@tdmu.edu.vn\",\"department_id\":2,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC16\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":16}"
+    },
+    {
+        "id": 63,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 17,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb H\\u1ed3ng\",\"degree\":\"TS\",\"phone\":\"0369942982\",\"email\":\"hongnt.ktcn@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC17\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":17}"
+    },
+    {
+        "id": 64,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 18,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Ho\\u00e0ng M\\u1ea1nh H\\u00e0\",\"degree\":\"TS\",\"phone\":\"0989127583\",\"email\":\"hahm@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC18\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":18}"
+    },
+    {
+        "id": 65,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 19,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Danh Minh Tr\\u00ed\",\"degree\":\"ThS\",\"phone\":\"0902147516\",\"email\":\"trindm@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC19\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":19}"
+    },
+    {
+        "id": 66,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 20,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"L\\u00ea T\\u1eeb Minh Tr\\u00ed\",\"degree\":\"ThS\",\"phone\":\"0909050688\",\"email\":\"triltm@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC20\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":20}"
+    },
+    {
+        "id": 67,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 21,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Ng\\u00f4 Th\\u1ecb Ng\\u1ecdc D\\u1ecbu\",\"degree\":\"ThS\",\"phone\":\"0794849886\",\"email\":\"diuntn@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC21\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":21}"
+    },
+    {
+        "id": 68,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 22,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"B\\u00f9i S\\u1ef9 V\\u01b0\\u01a1ng\",\"degree\":\"ThS\",\"phone\":\"0909412000\",\"email\":\"vuongbs@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC22\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":22}"
+    },
+    {
+        "id": 69,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 23,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ebf B\\u1ea3o\",\"degree\":\"ThS\",\"phone\":\"0937068474\",\"email\":\"baont@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC23\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":23}"
+    },
+    {
+        "id": 70,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 24,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Ng\\u1ecdc Th\\u1eadn\",\"degree\":\"ThS\",\"phone\":\"0941939448\",\"email\":\"thannn@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC24\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":24}"
+    },
+    {
+        "id": 71,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 25,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n \\u0110\\u00ecnh Th\\u1ecd\",\"degree\":\"ThS\",\"phone\":\"0378868285\",\"email\":\"thond@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC25\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":25}"
+    },
+    {
+        "id": 72,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 26,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Cao Thanh Xu\\u00e2n\",\"degree\":\"ThS\",\"phone\":\"0972457007\",\"email\":\"xuanct@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC26\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":26}"
+    },
+    {
+        "id": 73,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 27,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"V\\u00f5 Minh Ti\\u1ebfn\",\"degree\":\"ThS\",\"phone\":\"0356040656\",\"email\":\"tienvm.tg@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC27\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":27}"
+    },
+    {
+        "id": 74,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 28,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"T\\u00f4 V\\u0129nh B\\u1ea3o\",\"degree\":\"ThS\",\"phone\":\"0933223508\",\"email\":\"baotv@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC28\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":28}"
+    },
+    {
+        "id": 75,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 29,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u00e0nh Ph\\u01b0\\u01a1ng\",\"degree\":\"ThS\",\"phone\":\"0983830895\",\"email\":\"phuongnt@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC29\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":29}"
+    },
+    {
+        "id": 76,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 30,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Tr\\u1ecbnh Tr\\u1ecdng Th\\u00e0nh\",\"degree\":\"ThS\",\"phone\":\"0362733555\",\"email\":\"thanhtt@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC30\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":30}"
+    },
+    {
+        "id": 77,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 31,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Cao Ho\\u00e0i Ph\\u01b0\\u01a1ng\",\"degree\":\"ThS\",\"phone\":\"0977403650\",\"email\":\"phuongnch@tdmu.edu.vn\",\"department_id\":27,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC31\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":31}"
+    },
+    {
+        "id": 78,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 32,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Th\\u1ee7y\",\"degree\":\"ThS\",\"phone\":\"0388906377\",\"email\":\"thuynt1982@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC32\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":32}"
+    },
+    {
+        "id": 79,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 33,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n Thu H\\u01b0\\u01a1ng\",\"degree\":\"ThS\",\"phone\":\"0972420331\",\"email\":\"huongtt@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC33\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":33}"
+    },
+    {
+        "id": 80,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 34,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"H\\u1ed3 \\u0110\\u1eafc H\\u01b0ng\",\"degree\":\"ThS\",\"phone\":\"0908558714\",\"email\":\"hunghd@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC34\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":34}"
+    },
+    {
+        "id": 81,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 35,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"B\\u00f9i Thanh Khi\\u1ebft\",\"degree\":\"TS\",\"phone\":\"0934003777\",\"email\":\"khietbt@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC35\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":35}"
+    },
+    {
+        "id": 82,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 36,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u00e0nh Trung\",\"degree\":\"ThS\",\"phone\":\"0901265044\",\"email\":\"trungnt@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC36\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":36}"
+    },
+    {
+        "id": 83,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 37,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Ng\\u00f4 H\\u1ed3ng Minh\",\"degree\":\"ThS\",\"phone\":\"0909533803\",\"email\":\"minhnh@tdmu.edu.vn\",\"department_id\":28,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC37\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":37}"
+    },
+    {
+        "id": 84,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 38,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n T\\u1ea5n L\\u1ed9c\",\"degree\":\"ThS\",\"phone\":\"0914290456\",\"email\":\"locnt@tdmu.edu.vn\",\"department_id\":28,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC38\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":38}"
+    },
+    {
+        "id": 85,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 39,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n \\u0110\\u1ee9c Ho\\u00e0n\",\"degree\":\"ThS\",\"phone\":\"0908296065\",\"email\":\"hoantd@tdmu.edu.vn\",\"department_id\":28,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC39\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":39}"
+    },
+    {
+        "id": 86,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 40,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"H\\u1ed3 Ng\\u1ecdc Gi\\u00e0u\",\"degree\":\"ThS\",\"phone\":\"0932004855\",\"email\":\"giauhn.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC040\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":40}"
+    },
+    {
+        "id": 87,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 41,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n Th\\u1ecb Qu\\u1ef3nh Nga\",\"degree\":\"ThS\",\"phone\":\"0336773815\",\"email\":\"ngattq.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC041\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":41}"
+    },
+    {
+        "id": 88,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 42,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Ph\\u1ea1m Nguy\\u1ec5n H\\u1eefu Thi\\u1ec7n\",\"degree\":\"ThS\",\"phone\":\"0346714040\",\"email\":\"thienpnh.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC042\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":42}"
+    },
+    {
+        "id": 89,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 43,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"L\\u00ea Thanh Phong\",\"degree\":\"ThS\",\"phone\":\"0347501075\",\"email\":\"phonglt.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC043\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":43}"
+    },
+    {
+        "id": 90,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 44,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"D\\u01b0\\u01a1ng Ph\\u1ea1m Ng\\u1ecdc Di\\u1ec5m\",\"degree\":\"ThS\",\"phone\":\"0343840070\",\"email\":\"ngocdiemduong9999@gmail.com\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC044\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":44}"
+    },
+    {
+        "id": 91,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 45,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Xu\\u00e2n C\\u01b0\\u1eddng\",\"degree\":\"ThS\",\"phone\":\"0382453914\",\"email\":\"cuongnx.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC045\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":45}"
+    },
+    {
+        "id": 92,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 46,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Ho\\u00e0ng S\\u1ef9\",\"degree\":\"TS\",\"phone\":\"0908755454\",\"email\":\"nguyenhoangsy@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC046\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":46}"
+    },
+    {
+        "id": 93,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 47,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Dai Nguy\\u00ean Thi\\u1ec7n\",\"degree\":\"ThS\",\"phone\":\"0909319267\",\"email\":\"thiendm.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC047\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":47}"
+    },
+    {
+        "id": 94,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 48,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"L\\u00ea Th\\u1ecb Thu\\u1ef3 Trang\",\"degree\":\"ThS\",\"phone\":\"0857373577\",\"email\":\"trangltt.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC048\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":48}"
+    },
+    {
+        "id": 95,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 49,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb B\\u00edch Ng\\u1ecdc\",\"degree\":\"ThS\",\"phone\":\"0975207638\",\"email\":null,\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC049\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":49}"
+    },
+    {
+        "id": 96,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 50,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n Duy Th\\u1ea3o Minh\",\"degree\":\"ThS\",\"phone\":\"0915156466\",\"email\":\"minhtdt.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC050\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":50}"
+    },
+    {
+        "id": 97,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 51,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Thu\\u00fd An\",\"degree\":\"ThS\",\"phone\":\"0976057047\",\"email\":\"anntt.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC051\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":51}"
+    },
+    {
+        "id": 98,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 52,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Minh L\\u1ee3i\",\"degree\":\"ThS\",\"phone\":\"0968962439\",\"email\":null,\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC052\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":52}"
+    },
+    {
+        "id": 99,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 53,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n Th\\u00f4ng Minh\",\"degree\":\"ThS\",\"phone\":\"0986792280\",\"email\":\"minhtt.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC053\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":53}"
+    },
+    {
+        "id": 100,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 54,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n B\\u00ecnh Minh\",\"degree\":\"ThS\",\"phone\":\"0918449749\",\"email\":null,\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC054\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":54}"
+    },
+    {
+        "id": 101,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 55,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"H\\u1ee9a C\\u1ea9m H\\u00e0o\",\"degree\":\"TS\",\"phone\":\"0932783193\",\"email\":null,\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC055\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":55}"
+    },
+    {
+        "id": 102,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 56,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n Ph\\u01b0\\u1edbc \\u0110\\u1ee9c\",\"degree\":\"ThS\",\"phone\":\"0856940246\",\"email\":\"ductp.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC056\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":56}"
+    },
+    {
+        "id": 103,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 57,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Anh T\\u00fa\",\"degree\":\"ThS\",\"phone\":\"0902880088\",\"email\":\"tuna.tg@tdmu.edu.vn\",\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC057\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":57}"
+    },
+    {
+        "id": 104,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 58,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Minh Thi\\u1ec7n\",\"degree\":\"ThS\",\"phone\":\"0848334333\",\"email\":null,\"department_id\":26,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC058\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":58}"
+    },
+    {
+        "id": 105,
+        "user_id": 3,
+        "table_name": "departments",
+        "action": "create",
+        "entity_id": 30,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"department_name\":\"Ti\\u1ebfng Anh\",\"department_code\":\"TIENGANH\",\"faculty_id\":5,\"status_id\":8,\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":30}"
+    },
+    {
+        "id": 106,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 59,
+        "logged_at": "2025-09-18 06:36:34",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n H\\u1ed3ng Minh\",\"degree\":\"ThS\",\"phone\":\"098495855\",\"email\":\"nghminh@tdmu.edu.vn\",\"department_id\":30,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC059\",\"updated_at\":\"2025-09-18 06:36:34\",\"created_at\":\"2025-09-18 06:36:34\",\"id\":59}"
+    },
+    {
+        "id": 107,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "update",
+        "entity_id": 1,
+        "logged_at": "2025-09-18 06:40:04",
+        "changes_json": "{\"status_id\":\"8\",\"updated_at\":\"2025-09-18 06:40:04\"}"
+    },
+    {
+        "id": 108,
+        "user_id": 3,
+        "table_name": "departments",
+        "action": "update",
+        "entity_id": 9,
+        "logged_at": "2025-09-20 16:31:10",
+        "changes_json": "{\"department_name\":\"T\\u00e0i ch\\u00ednh - Ng\\u00e2n h\\u00e0ng\",\"updated_at\":\"2025-09-20 16:31:10\"}"
+    },
+    {
+        "id": 109,
+        "user_id": 3,
+        "table_name": "departments",
+        "action": "update",
+        "entity_id": 5,
+        "logged_at": "2025-09-20 16:31:21",
+        "changes_json": "{\"department_name\":\"M\\u1ea1ng v\\u00e0 An to\\u00e0n th\\u00f4ng tin\",\"updated_at\":\"2025-09-20 16:31:21\"}"
+    },
+    {
+        "id": 110,
+        "user_id": 3,
+        "table_name": "departments",
+        "action": "create",
+        "entity_id": 31,
+        "logged_at": "2025-09-20 16:42:15",
+        "changes_json": "{\"department_code\":\"KTPM\",\"department_name\":\"K\\u1ef9 Thu\\u1eadt Ph\\u1ea7n M\\u1ec1m\",\"faculty_id\":5,\"status_id\":\"1\",\"updated_at\":\"2025-09-20 16:42:15\",\"created_at\":\"2025-09-20 16:42:15\",\"id\":31}"
+    },
+    {
+        "id": 111,
+        "user_id": 3,
+        "table_name": "departments",
+        "action": "create",
+        "entity_id": 32,
+        "logged_at": "2025-09-20 16:43:01",
+        "changes_json": "{\"department_code\":\"QTKD\",\"department_name\":\"Qu\\u1ea3n Tr\\u1ecb Kinh Doanh\",\"faculty_id\":10,\"status_id\":\"1\",\"updated_at\":\"2025-09-20 16:43:01\",\"created_at\":\"2025-09-20 16:43:01\",\"id\":32}"
+    },
+    {
+        "id": 112,
+        "user_id": 3,
+        "table_name": "departments",
+        "action": "create",
+        "entity_id": 33,
+        "logged_at": "2025-09-20 17:05:37",
+        "changes_json": "{\"department_code\":\"QTKD\",\"department_name\":\"Qu\\u1ea3n Tr\\u1ecb Kinh Doanh\",\"faculty_id\":10,\"status_id\":\"1\",\"updated_at\":\"2025-09-20 17:05:37\",\"created_at\":\"2025-09-20 17:05:37\",\"id\":33}"
+    },
+    {
+        "id": 113,
+        "user_id": 3,
+        "table_name": "faculties",
+        "action": "update",
+        "entity_id": 23,
+        "logged_at": "2025-09-20 17:07:53",
+        "changes_json": "{\"faculty_name\":\"X\\u00e2y D\\u1ef1ng\",\"updated_at\":\"2025-09-20 17:07:53\"}"
+    },
+    {
+        "id": 114,
+        "user_id": 3,
+        "table_name": "faculties",
+        "action": "update",
+        "entity_id": 19,
+        "logged_at": "2025-09-20 17:08:08",
+        "changes_json": "{\"faculty_name\":\"Du L\\u1ecbch & Kh\\u00e1ch S\\u1ea1n\",\"updated_at\":\"2025-09-20 17:08:08\"}"
+    },
+    {
+        "id": 115,
+        "user_id": 3,
+        "table_name": "faculties",
+        "action": "update",
+        "entity_id": 23,
+        "logged_at": "2025-09-20 17:08:29",
+        "changes_json": "{\"faculty_name\":\"Khoa X\\u00e2y D\\u1ef1ng\",\"updated_at\":\"2025-09-20 17:08:29\"}"
+    },
+    {
+        "id": 116,
+        "user_id": 3,
+        "table_name": "faculties",
+        "action": "update",
+        "entity_id": 19,
+        "logged_at": "2025-09-20 17:08:37",
+        "changes_json": "{\"faculty_name\":\"Khoa Du L\\u1ecbch & Kh\\u00e1ch S\\u1ea1n\",\"updated_at\":\"2025-09-20 17:08:37\"}"
+    },
+    {
+        "id": 117,
+        "user_id": 3,
+        "table_name": "faculties",
+        "action": "update",
+        "entity_id": 5,
+        "logged_at": "2025-09-20 17:08:44",
+        "changes_json": "{\"faculty_name\":\"Khoa C\\u00f4ng Ngh\\u1ec7 Th\\u00f4ng Tin & Chuy\\u1ec3n \\u0110\\u1ed5i S\\u1ed1\",\"updated_at\":\"2025-09-20 17:08:44\"}"
+    },
+    {
+        "id": 118,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 59,
+        "logged_at": "2025-09-23 06:56:27",
+        "changes_json": "{\"lecturer_code\":\"LEC40\",\"full_name\":\"Nguy\\u1ec5n Th\\u00e0nh Nam\",\"email\":\"thnam@tdmu.edu.vn\",\"phone\":\"099387374\",\"degree\":\"Th\",\"department_id\":\"9\",\"university_id\":2,\"status_id\":\"8\",\"updated_at\":\"2025-09-23 06:56:27\",\"created_at\":\"2025-09-23 06:56:27\",\"id\":59}"
+    },
+    {
+        "id": 119,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "update",
+        "entity_id": 59,
+        "logged_at": "2025-09-23 06:59:30",
+        "changes_json": "{\"degree\":\"ThS\",\"updated_at\":\"2025-09-23 06:59:30\"}"
+    },
+    {
+        "id": 120,
+        "user_id": 3,
+        "table_name": "faculties",
+        "action": "create",
+        "entity_id": 24,
+        "logged_at": "2025-09-23 07:04:00",
+        "changes_json": "{\"faculty_name\":\"Khoa S\\u01b0 ph\\u1ea1m\",\"status_id\":1,\"university_id\":2,\"updated_at\":\"2025-09-23 07:04:00\",\"created_at\":\"2025-09-23 07:04:00\",\"id\":24}"
+    },
+    {
+        "id": 121,
+        "user_id": 3,
+        "table_name": "faculties",
+        "action": "create",
+        "entity_id": 25,
+        "logged_at": "2025-09-23 07:04:17",
+        "changes_json": "{\"faculty_name\":\"Khoa C\\u00f4ng ngh\\u1ec7 v\\u00e0 Ph\\u00e1t tri\\u1ec3n b\\u1ec1n v\\u1eefng\",\"status_id\":1,\"university_id\":2,\"updated_at\":\"2025-09-23 07:04:17\",\"created_at\":\"2025-09-23 07:04:17\",\"id\":25}"
+    },
+    {
+        "id": 122,
+        "user_id": 3,
+        "table_name": "faculties",
+        "action": "create",
+        "entity_id": 26,
+        "logged_at": "2025-09-23 07:04:26",
+        "changes_json": "{\"faculty_name\":\"Khoa T\\u00e2m l\\u00fd h\\u1ecdc\",\"status_id\":1,\"university_id\":2,\"updated_at\":\"2025-09-23 07:04:26\",\"created_at\":\"2025-09-23 07:04:26\",\"id\":26}"
+    },
+    {
+        "id": 123,
+        "user_id": 3,
+        "table_name": "faculties",
+        "action": "create",
+        "entity_id": 27,
+        "logged_at": "2025-09-23 07:04:35",
+        "changes_json": "{\"faculty_name\":\"Khoa Ki\\u1ebfn tr\\u00fac \\u2013 X\\u00e2y d\\u1ef1ng \\u2013 Giao th\\u00f4ng\",\"status_id\":1,\"university_id\":2,\"updated_at\":\"2025-09-23 07:04:35\",\"created_at\":\"2025-09-23 07:04:35\",\"id\":27}"
+    },
+    {
+        "id": 124,
+        "user_id": 3,
+        "table_name": "faculties",
+        "action": "create",
+        "entity_id": 28,
+        "logged_at": "2025-09-23 07:04:44",
+        "changes_json": "{\"faculty_name\":\"Khoa Ngh\\u1ec7 thu\\u1eadt\",\"status_id\":1,\"university_id\":2,\"updated_at\":\"2025-09-23 07:04:44\",\"created_at\":\"2025-09-23 07:04:44\",\"id\":28}"
+    },
+    {
+        "id": 125,
+        "user_id": 3,
+        "table_name": "faculties",
+        "action": "create",
+        "entity_id": 29,
+        "logged_at": "2025-09-23 07:04:53",
+        "changes_json": "{\"faculty_name\":\"Khoa Du Lich\",\"status_id\":1,\"university_id\":2,\"updated_at\":\"2025-09-23 07:04:53\",\"created_at\":\"2025-09-23 07:04:53\",\"id\":29}"
+    },
+    {
+        "id": 126,
+        "user_id": 3,
+        "table_name": "faculties",
+        "action": "create",
+        "entity_id": 30,
+        "logged_at": "2025-09-23 07:06:07",
+        "changes_json": "{\"faculty_name\":\"Khoa Ngo\\u1ea1i ng\\u1eef\",\"status_id\":1,\"university_id\":2,\"updated_at\":\"2025-09-23 07:06:07\",\"created_at\":\"2025-09-23 07:06:07\",\"id\":30}"
+    },
+    {
+        "id": 127,
+        "user_id": 3,
+        "table_name": "departments",
+        "action": "create",
+        "entity_id": 34,
+        "logged_at": "2025-09-23 07:06:27",
+        "changes_json": "{\"department_code\":\"NNA\",\"department_name\":\"Ng\\u00f4n ng\\u1eef Anh\",\"faculty_id\":30,\"status_id\":\"1\",\"updated_at\":\"2025-09-23 07:06:27\",\"created_at\":\"2025-09-23 07:06:27\",\"id\":34}"
+    },
+    {
+        "id": 128,
+        "user_id": 3,
+        "table_name": "departments",
+        "action": "create",
+        "entity_id": 35,
+        "logged_at": "2025-09-23 07:06:49",
+        "changes_json": "{\"department_code\":\"NNH\",\"department_name\":\"Ng\\u00f4n ng\\u1eef H\\u00e0n\",\"faculty_id\":30,\"status_id\":\"1\",\"updated_at\":\"2025-09-23 07:06:49\",\"created_at\":\"2025-09-23 07:06:49\",\"id\":35}"
+    },
+    {
+        "id": 129,
+        "user_id": 3,
+        "table_name": "departments",
+        "action": "create",
+        "entity_id": 36,
+        "logged_at": "2025-09-23 07:07:02",
+        "changes_json": "{\"department_code\":\"NNT\",\"department_name\":\"Ng\\u00f4n ng\\u1eef Trung\",\"faculty_id\":30,\"status_id\":\"1\",\"updated_at\":\"2025-09-23 07:07:02\",\"created_at\":\"2025-09-23 07:07:02\",\"id\":36}"
+    },
+    {
+        "id": 130,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 60,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n Th\\u1ecb B\\u00edch\",\"degree\":\"TS\",\"phone\":\"0912345678\",\"email\":\"tranthibich@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC60\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":60}"
+    },
+    {
+        "id": 131,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 61,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"L\\u00ea Minh Ch\\u00e2u\",\"degree\":\"TS\",\"phone\":\"0987654321\",\"email\":\"leminhchau@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC61\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":61}"
+    },
+    {
+        "id": 132,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 62,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Ph\\u1ea1m V\\u0103n D\\u0169ng\",\"degree\":\"ThS\",\"phone\":\"0901234567\",\"email\":\"phamvandung@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC62\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":62}"
+    },
+    {
+        "id": 133,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 63,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Ho\\u00e0ng Th\\u1ecb H\\u1ea1nh\",\"degree\":\"ThS\",\"phone\":\"0938765432\",\"email\":\"hoangthihanh@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC63\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":63}"
+    },
+    {
+        "id": 134,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 64,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"V\\u0169 Thanh H\\u01b0\\u01a1ng\",\"degree\":\"ThS\",\"phone\":\"0910987654\",\"email\":\"vuthanhhuong@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC64\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":64}"
+    },
+    {
+        "id": 135,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 65,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"\\u0110inh V\\u0103n Kh\\u1ea3i\",\"degree\":\"ThS\",\"phone\":\"0923456789\",\"email\":\"dinhvankhai@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC65\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":65}"
+    },
+    {
+        "id": 136,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 66,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"B\\u00f9i Th\\u1ecb Lan\",\"degree\":\"ThS\",\"phone\":\"0945678901\",\"email\":\"buithilan@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC66\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":66}"
+    },
+    {
+        "id": 137,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 67,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Phan Minh Long\",\"degree\":\"ThS\",\"phone\":\"0956789012\",\"email\":\"phanminhlong@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC67\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":67}"
+    },
+    {
+        "id": 138,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 68,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Mai\",\"degree\":\"ThS\",\"phone\":\"0967890123\",\"email\":\"nguyenthimai@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC68\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":68}"
+    },
+    {
+        "id": 139,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 69,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"L\\u00ea V\\u0103n Nam\",\"degree\":\"ThS\",\"phone\":\"0978901234\",\"email\":\"levannam@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC69\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":69}"
+    },
+    {
+        "id": 140,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 70,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Tr\\u01b0\\u01a1ng Th\\u1ecb Nga\",\"degree\":\"ThS\",\"phone\":\"0989012345\",\"email\":\"truongthinga@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC70\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":70}"
+    },
+    {
+        "id": 141,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 71,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"V\\u00f5 Ho\\u00e0ng Ng\\u1ecdc\",\"degree\":\"ThS\",\"phone\":\"0912340987\",\"email\":\"vohoangngoc@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC71\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":71}"
+    },
+    {
+        "id": 142,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 72,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n V\\u0103n Ph\\u00fac\",\"degree\":\"ThS\",\"phone\":\"0923451098\",\"email\":\"nguyenvanphuc@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC72\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":72}"
+    },
+    {
+        "id": 143,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 73,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"\\u0110\\u1ed7 Th\\u1ecb Qu\\u1ef3nh\",\"degree\":\"ThS\",\"phone\":\"0934562109\",\"email\":\"dothiquynh@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC73\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":73}"
+    },
+    {
+        "id": 144,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 74,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"L\\u00fd Minh S\\u01a1n\",\"degree\":\"ThS\",\"phone\":\"0945673210\",\"email\":\"lyminhson@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC74\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":74}"
+    },
+    {
+        "id": 145,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 75,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Ph\\u1ea1m Th\\u1ecb Th\\u1ea3o\",\"degree\":\"ThS\",\"phone\":\"0956784321\",\"email\":\"phamthithao@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC75\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":75}"
+    },
+    {
+        "id": 146,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 76,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n V\\u0103n Ti\\u1ebfn\",\"degree\":\"TS\",\"phone\":\"0967895432\",\"email\":\"tranvantien@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC76\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":76}"
+    },
+    {
+        "id": 147,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 77,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Uy\\u00ean\",\"degree\":\"TS\",\"phone\":\"0978906543\",\"email\":\"nguyenthiyen@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC77\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":77}"
+    },
+    {
+        "id": 148,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 78,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Ho\\u00e0ng V\\u0103n Vinh\",\"degree\":\"ThS\",\"phone\":\"0989017654\",\"email\":\"hoangvanvinh@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC78\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":78}"
+    },
+    {
+        "id": 149,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 79,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"B\\u00f9i Th\\u1ecb Xu\\u00e2n\",\"degree\":\"ThS\",\"phone\":\"0912348765\",\"email\":\"buithixuan@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC79\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":79}"
+    },
+    {
+        "id": 150,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 80,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Phan V\\u0103n Y\\u00ean\",\"degree\":\"ThS\",\"phone\":\"0923459876\",\"email\":\"phanvanyen@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC80\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":80}"
+    },
+    {
+        "id": 151,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 81,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"L\\u00ea Th\\u1ecb \\u00c1nh\",\"degree\":\"ThS\",\"phone\":\"0934560987\",\"email\":\"lethiang@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC81\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":81}"
+    },
+    {
+        "id": 152,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 82,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Ho\\u00e0ng B\\u00ecnh\",\"degree\":\"ThS\",\"phone\":\"0945671098\",\"email\":\"nguyenhoangbinh@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC82\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":82}"
+    },
+    {
+        "id": 153,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 83,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n Minh C\\u01b0\\u1eddng\",\"degree\":\"ThS\",\"phone\":\"0956782109\",\"email\":\"tranminhcuong@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC83\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":83}"
+    },
+    {
+        "id": 154,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 84,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"V\\u0169 Th\\u1ecb Di\\u1ec5m\",\"degree\":\"ThS\",\"phone\":\"0967893210\",\"email\":\"vuthidiem@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC84\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":84}"
+    },
+    {
+        "id": 155,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 85,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"\\u0110inh Minh \\u0110\\u1ee9c\",\"degree\":\"ThS\",\"phone\":\"0978904321\",\"email\":\"dinhminhduc@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC85\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":85}"
+    },
+    {
+        "id": 156,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 86,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Ph\\u1ea1m Th\\u1ecb Giang\",\"degree\":\"ThS\",\"phone\":\"0989015432\",\"email\":\"phamthigiang@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC86\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":86}"
+    },
+    {
+        "id": 157,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 87,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"L\\u00ea V\\u0103n H\\u1ea3i\",\"degree\":\"ThS\",\"phone\":\"0912346543\",\"email\":\"levanhai@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC87\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":87}"
+    },
+    {
+        "id": 158,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 88,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb H\\u00f2a\",\"degree\":\"ThS\",\"phone\":\"0923457654\",\"email\":\"nguyenthihoa@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC88\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":88}"
+    },
+    {
+        "id": 159,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 89,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Tr\\u01b0\\u01a1ng V\\u0103n Khang\",\"degree\":\"ThS\",\"phone\":\"0934568765\",\"email\":\"truongvankhang@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC89\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":89}"
+    },
+    {
+        "id": 160,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 90,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Ho\\u00e0ng Th\\u1ecb Ki\\u1ec1u\",\"degree\":\"ThS\",\"phone\":\"0945679876\",\"email\":\"hoangthikieu@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC90\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":90}"
+    },
+    {
+        "id": 161,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 91,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"B\\u00f9i V\\u0103n L\\u1ed9c\",\"degree\":\"ThS\",\"phone\":\"0956780987\",\"email\":\"buivanloc@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC91\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":91}"
+    },
+    {
+        "id": 162,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 92,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Phan Th\\u1ecb Ly\",\"degree\":\"ThS\",\"phone\":\"0967891098\",\"email\":\"phanthily@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC92\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":92}"
+    },
+    {
+        "id": 163,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 93,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"L\\u00ea Minh M\\u1ea1nh\",\"degree\":\"ThS\",\"phone\":\"0978902109\",\"email\":\"leminhmanh@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC93\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":93}"
+    },
+    {
+        "id": 164,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 94,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Ng\\u1ecdc\",\"degree\":\"TS\",\"phone\":\"0989013210\",\"email\":\"nguyenthihoc@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC94\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":94}"
+    },
+    {
+        "id": 165,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 95,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n V\\u0103n Ph\\u00e1t\",\"degree\":\"ThS\",\"phone\":\"0912344321\",\"email\":\"tranvanphat@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC95\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":95}"
+    },
+    {
+        "id": 166,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 96,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"V\\u00f5 Th\\u1ecb Ph\\u01b0\\u01a1ng\",\"degree\":\"ThS\",\"phone\":\"0923455432\",\"email\":\"vothiphuong@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC96\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":96}"
+    },
+    {
+        "id": 167,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 97,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"\\u0110\\u1ed7 V\\u0103n Quang\",\"degree\":\"ThS\",\"phone\":\"0934566543\",\"email\":\"dovanquang@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC97\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":97}"
+    },
+    {
+        "id": 168,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 98,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"L\\u00fd Th\\u1ecb Thanh\",\"degree\":\"ThS\",\"phone\":\"0945677654\",\"email\":\"lythithanh@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC98\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":98}"
+    },
+    {
+        "id": 169,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 99,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Ph\\u1ea1m Minh Tu\\u1ea5n\",\"degree\":\"ThS\",\"phone\":\"0956788765\",\"email\":\"phamminhtuan@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC99\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":99}"
+    },
+    {
+        "id": 170,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 100,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Tuy\\u1ebft\",\"degree\":\"ThS\",\"phone\":\"0967899876\",\"email\":\"nguyenthituyet@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC100\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":100}"
+    },
+    {
+        "id": 171,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 101,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Ho\\u00e0ng V\\u0103n V\\u0169\",\"degree\":\"ThS\",\"phone\":\"0978900987\",\"email\":\"hoangvanvu@tdmu.edu.vn\",\"department_id\":36,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC101\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":101}"
+    },
+    {
+        "id": 172,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 102,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n Th\\u1ecb Xu\\u00e2n\",\"degree\":\"ThS\",\"phone\":\"'0989011098\",\"email\":\"tranthixuan@tdmu.edu.vn\",\"department_id\":36,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC102\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":102}"
+    },
+    {
+        "id": 173,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 103,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"B\\u00f9i Minh Y\\u1ebfn\",\"degree\":\"ThS\",\"phone\":\"0912342109\",\"email\":\"buiminhyen@tdmu.edu.vn\",\"department_id\":36,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC103\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":103}"
+    },
+    {
+        "id": 174,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 104,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Phan V\\u0103n Duy\",\"degree\":\"ThS\",\"phone\":\"0923453210\",\"email\":\"phanvanduy@tdmu.edu.vn\",\"department_id\":36,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC104\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":104}"
+    },
+    {
+        "id": 175,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 105,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"L\\u00ea Th\\u1ecb H\\u01b0\\u01a1ng\",\"degree\":\"TS\",\"phone\":\"0934564321\",\"email\":\"lethihuong@tdmu.edu.vn\",\"department_id\":36,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC105\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":105}"
+    },
+    {
+        "id": 176,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 106,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n V\\u0103n C\\u01b0\\u1eddng\",\"degree\":\"ThS\",\"phone\":\"0945675432\",\"email\":\"nguyenvancuong@tdmu.edu.vn\",\"department_id\":36,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC106\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":106}"
+    },
+    {
+        "id": 177,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 107,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n Th\\u1ecb Lan Anh\",\"degree\":\"ThS\",\"phone\":\"0956786543\",\"email\":\"tranthilananh@tdmu.edu.vn\",\"department_id\":36,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC107\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":107}"
+    },
+    {
+        "id": 178,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 108,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"V\\u00f5 Minh Ho\\u00e0ng\",\"degree\":\"ThS\",\"phone\":\"0967897654\",\"email\":\"vominhhoang@tdmu.edu.vn\",\"department_id\":36,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC108\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":108}"
+    },
+    {
+        "id": 179,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 109,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"\\u0110inh Th\\u1ecb H\\u1ea1nh\",\"degree\":\"ThS\",\"phone\":\"0978908765\",\"email\":\"dinhthihanh@tdmu.edu.vn\",\"department_id\":36,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC109\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":109}"
+    },
+    {
+        "id": 180,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 110,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Ph\\u1ea1m V\\u0103n Kh\\u00e1nh\",\"degree\":\"ThS\",\"phone\":\"0989019876\",\"email\":\"phamvankhanh@tdmu.edu.vn\",\"department_id\":35,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC110\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":110}"
+    },
+    {
+        "id": 181,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 111,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"L\\u00ea Th\\u1ecb Linh\",\"degree\":\"ThS\",\"phone\":\"0912340987\",\"email\":\"lethilinh@tdmu.edu.vn\",\"department_id\":35,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC111\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":111}"
+    },
+    {
+        "id": 182,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 112,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Ho\\u00e0ng Nam\",\"degree\":\"ThS\",\"phone\":\"0923451098\",\"email\":\"nguyenhoangnam@tdmu.edu.vn\",\"department_id\":35,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC112\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":112}"
+    },
+    {
+        "id": 183,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 113,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Tr\\u01b0\\u01a1ng Th\\u1ecb Oanh\",\"degree\":\"ThS\",\"phone\":\"0934562109\",\"email\":\"truongthioanh@tdmu.edu.vn\",\"department_id\":35,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC113\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":113}"
+    },
+    {
+        "id": 184,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 114,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Ho\\u00e0ng V\\u0103n Qu\\u00fd\",\"degree\":\"TS\",\"phone\":\"0945673210\",\"email\":\"hoangvanquy@tdmu.edu.vn\",\"department_id\":35,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC114\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":114}"
+    },
+    {
+        "id": 185,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 115,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"B\\u00f9i Th\\u1ecb Thanh\",\"degree\":\"ThS\",\"phone\":\"0956784321\",\"email\":\"buithithanh@tdmu.edu.vn\",\"department_id\":35,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC115\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":115}"
+    },
+    {
+        "id": 186,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 116,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Phan Minh Tr\\u00ed\",\"degree\":\"ThS\",\"phone\":\"0967895432\",\"email\":\"phanminhtri@tdmu.edu.vn\",\"department_id\":35,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC116\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":116}"
+    },
+    {
+        "id": 187,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 117,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"L\\u00ea Th\\u1ecb V\\u00e2n\",\"degree\":\"ThS\",\"phone\":\"0978906543\",\"email\":\"lethivan@tdmu.edu.vn\",\"department_id\":35,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC117\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":117}"
+    },
+    {
+        "id": 188,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 118,
+        "logged_at": "2025-09-23 07:17:28",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n V\\u0103n T\\u00e0i\",\"degree\":\"ThS\",\"phone\":\"0989017654\",\"email\":\"nguyenvantai@tdmu.edu.vn\",\"department_id\":35,\"university_id\":2,\"status_id\":1,\"lecturer_code\":\"LEC118\",\"updated_at\":\"2025-09-23 07:17:28\",\"created_at\":\"2025-09-23 07:17:28\",\"id\":118}"
+    },
+    {
+        "id": 189,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 111,
+        "logged_at": "2025-09-23 07:19:36",
+        "changes_json": "{\"id\":111,\"lecturer_code\":\"LEC111\",\"full_name\":\"L\\u00ea Th\\u1ecb Linh\",\"degree\":\"ThS\",\"email\":\"lethilinh@tdmu.edu.vn\",\"phone\":\"0912340987\",\"department_id\":35,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 190,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 112,
+        "logged_at": "2025-09-23 07:19:36",
+        "changes_json": "{\"id\":112,\"lecturer_code\":\"LEC112\",\"full_name\":\"Nguy\\u1ec5n Ho\\u00e0ng Nam\",\"degree\":\"ThS\",\"email\":\"nguyenhoangnam@tdmu.edu.vn\",\"phone\":\"0923451098\",\"department_id\":35,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 191,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 113,
+        "logged_at": "2025-09-23 07:19:36",
+        "changes_json": "{\"id\":113,\"lecturer_code\":\"LEC113\",\"full_name\":\"Tr\\u01b0\\u01a1ng Th\\u1ecb Oanh\",\"degree\":\"ThS\",\"email\":\"truongthioanh@tdmu.edu.vn\",\"phone\":\"0934562109\",\"department_id\":35,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 192,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 114,
+        "logged_at": "2025-09-23 07:19:36",
+        "changes_json": "{\"id\":114,\"lecturer_code\":\"LEC114\",\"full_name\":\"Ho\\u00e0ng V\\u0103n Qu\\u00fd\",\"degree\":\"TS\",\"email\":\"hoangvanquy@tdmu.edu.vn\",\"phone\":\"0945673210\",\"department_id\":35,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 193,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 115,
+        "logged_at": "2025-09-23 07:19:36",
+        "changes_json": "{\"id\":115,\"lecturer_code\":\"LEC115\",\"full_name\":\"B\\u00f9i Th\\u1ecb Thanh\",\"degree\":\"ThS\",\"email\":\"buithithanh@tdmu.edu.vn\",\"phone\":\"0956784321\",\"department_id\":35,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 194,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 116,
+        "logged_at": "2025-09-23 07:19:36",
+        "changes_json": "{\"id\":116,\"lecturer_code\":\"LEC116\",\"full_name\":\"Phan Minh Tr\\u00ed\",\"degree\":\"ThS\",\"email\":\"phanminhtri@tdmu.edu.vn\",\"phone\":\"0967895432\",\"department_id\":35,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 195,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 117,
+        "logged_at": "2025-09-23 07:19:36",
+        "changes_json": "{\"id\":117,\"lecturer_code\":\"LEC117\",\"full_name\":\"L\\u00ea Th\\u1ecb V\\u00e2n\",\"degree\":\"ThS\",\"email\":\"lethivan@tdmu.edu.vn\",\"phone\":\"0978906543\",\"department_id\":35,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 196,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 118,
+        "logged_at": "2025-09-23 07:19:36",
+        "changes_json": "{\"id\":118,\"lecturer_code\":\"LEC118\",\"full_name\":\"Nguy\\u1ec5n V\\u0103n T\\u00e0i\",\"degree\":\"ThS\",\"email\":\"nguyenvantai@tdmu.edu.vn\",\"phone\":\"0989017654\",\"department_id\":35,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 197,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 101,
+        "logged_at": "2025-09-23 07:19:43",
+        "changes_json": "{\"id\":101,\"lecturer_code\":\"LEC101\",\"full_name\":\"Ho\\u00e0ng V\\u0103n V\\u0169\",\"degree\":\"ThS\",\"email\":\"hoangvanvu@tdmu.edu.vn\",\"phone\":\"0978900987\",\"department_id\":36,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 198,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 102,
+        "logged_at": "2025-09-23 07:19:43",
+        "changes_json": "{\"id\":102,\"lecturer_code\":\"LEC102\",\"full_name\":\"Tr\\u1ea7n Th\\u1ecb Xu\\u00e2n\",\"degree\":\"ThS\",\"email\":\"tranthixuan@tdmu.edu.vn\",\"phone\":\"'0989011098\",\"department_id\":36,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 199,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 103,
+        "logged_at": "2025-09-23 07:19:43",
+        "changes_json": "{\"id\":103,\"lecturer_code\":\"LEC103\",\"full_name\":\"B\\u00f9i Minh Y\\u1ebfn\",\"degree\":\"ThS\",\"email\":\"buiminhyen@tdmu.edu.vn\",\"phone\":\"0912342109\",\"department_id\":36,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 200,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 104,
+        "logged_at": "2025-09-23 07:19:43",
+        "changes_json": "{\"id\":104,\"lecturer_code\":\"LEC104\",\"full_name\":\"Phan V\\u0103n Duy\",\"degree\":\"ThS\",\"email\":\"phanvanduy@tdmu.edu.vn\",\"phone\":\"0923453210\",\"department_id\":36,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 201,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 105,
+        "logged_at": "2025-09-23 07:19:43",
+        "changes_json": "{\"id\":105,\"lecturer_code\":\"LEC105\",\"full_name\":\"L\\u00ea Th\\u1ecb H\\u01b0\\u01a1ng\",\"degree\":\"TS\",\"email\":\"lethihuong@tdmu.edu.vn\",\"phone\":\"0934564321\",\"department_id\":36,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 202,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 106,
+        "logged_at": "2025-09-23 07:19:43",
+        "changes_json": "{\"id\":106,\"lecturer_code\":\"LEC106\",\"full_name\":\"Nguy\\u1ec5n V\\u0103n C\\u01b0\\u1eddng\",\"degree\":\"ThS\",\"email\":\"nguyenvancuong@tdmu.edu.vn\",\"phone\":\"0945675432\",\"department_id\":36,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 203,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 107,
+        "logged_at": "2025-09-23 07:19:43",
+        "changes_json": "{\"id\":107,\"lecturer_code\":\"LEC107\",\"full_name\":\"Tr\\u1ea7n Th\\u1ecb Lan Anh\",\"degree\":\"ThS\",\"email\":\"tranthilananh@tdmu.edu.vn\",\"phone\":\"0956786543\",\"department_id\":36,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 204,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 108,
+        "logged_at": "2025-09-23 07:19:43",
+        "changes_json": "{\"id\":108,\"lecturer_code\":\"LEC108\",\"full_name\":\"V\\u00f5 Minh Ho\\u00e0ng\",\"degree\":\"ThS\",\"email\":\"vominhhoang@tdmu.edu.vn\",\"phone\":\"0967897654\",\"department_id\":36,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 205,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 109,
+        "logged_at": "2025-09-23 07:19:43",
+        "changes_json": "{\"id\":109,\"lecturer_code\":\"LEC109\",\"full_name\":\"\\u0110inh Th\\u1ecb H\\u1ea1nh\",\"degree\":\"ThS\",\"email\":\"dinhthihanh@tdmu.edu.vn\",\"phone\":\"0978908765\",\"department_id\":36,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 206,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 110,
+        "logged_at": "2025-09-23 07:19:43",
+        "changes_json": "{\"id\":110,\"lecturer_code\":\"LEC110\",\"full_name\":\"Ph\\u1ea1m V\\u0103n Kh\\u00e1nh\",\"degree\":\"ThS\",\"email\":\"phamvankhanh@tdmu.edu.vn\",\"phone\":\"0989019876\",\"department_id\":35,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 207,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 60,
+        "logged_at": "2025-09-23 07:19:55",
+        "changes_json": "{\"id\":60,\"lecturer_code\":\"LEC60\",\"full_name\":\"Tr\\u1ea7n Th\\u1ecb B\\u00edch\",\"degree\":\"TS\",\"email\":\"tranthibich@tdmu.edu.vn\",\"phone\":\"0912345678\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 208,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 62,
+        "logged_at": "2025-09-23 07:20:01",
+        "changes_json": "{\"id\":62,\"lecturer_code\":\"LEC62\",\"full_name\":\"Ph\\u1ea1m V\\u0103n D\\u0169ng\",\"degree\":\"ThS\",\"email\":\"phamvandung@tdmu.edu.vn\",\"phone\":\"0901234567\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 209,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 63,
+        "logged_at": "2025-09-23 07:20:01",
+        "changes_json": "{\"id\":63,\"lecturer_code\":\"LEC63\",\"full_name\":\"Ho\\u00e0ng Th\\u1ecb H\\u1ea1nh\",\"degree\":\"ThS\",\"email\":\"hoangthihanh@tdmu.edu.vn\",\"phone\":\"0938765432\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 210,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 64,
+        "logged_at": "2025-09-23 07:20:01",
+        "changes_json": "{\"id\":64,\"lecturer_code\":\"LEC64\",\"full_name\":\"V\\u0169 Thanh H\\u01b0\\u01a1ng\",\"degree\":\"ThS\",\"email\":\"vuthanhhuong@tdmu.edu.vn\",\"phone\":\"0910987654\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 211,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 65,
+        "logged_at": "2025-09-23 07:20:01",
+        "changes_json": "{\"id\":65,\"lecturer_code\":\"LEC65\",\"full_name\":\"\\u0110inh V\\u0103n Kh\\u1ea3i\",\"degree\":\"ThS\",\"email\":\"dinhvankhai@tdmu.edu.vn\",\"phone\":\"0923456789\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 212,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 66,
+        "logged_at": "2025-09-23 07:20:01",
+        "changes_json": "{\"id\":66,\"lecturer_code\":\"LEC66\",\"full_name\":\"B\\u00f9i Th\\u1ecb Lan\",\"degree\":\"ThS\",\"email\":\"buithilan@tdmu.edu.vn\",\"phone\":\"0945678901\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 213,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 67,
+        "logged_at": "2025-09-23 07:20:01",
+        "changes_json": "{\"id\":67,\"lecturer_code\":\"LEC67\",\"full_name\":\"Phan Minh Long\",\"degree\":\"ThS\",\"email\":\"phanminhlong@tdmu.edu.vn\",\"phone\":\"0956789012\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 214,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 68,
+        "logged_at": "2025-09-23 07:20:01",
+        "changes_json": "{\"id\":68,\"lecturer_code\":\"LEC68\",\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Mai\",\"degree\":\"ThS\",\"email\":\"nguyenthimai@tdmu.edu.vn\",\"phone\":\"0967890123\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 215,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 69,
+        "logged_at": "2025-09-23 07:20:01",
+        "changes_json": "{\"id\":69,\"lecturer_code\":\"LEC69\",\"full_name\":\"L\\u00ea V\\u0103n Nam\",\"degree\":\"ThS\",\"email\":\"levannam@tdmu.edu.vn\",\"phone\":\"0978901234\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 216,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 70,
+        "logged_at": "2025-09-23 07:20:01",
+        "changes_json": "{\"id\":70,\"lecturer_code\":\"LEC70\",\"full_name\":\"Tr\\u01b0\\u01a1ng Th\\u1ecb Nga\",\"degree\":\"ThS\",\"email\":\"truongthinga@tdmu.edu.vn\",\"phone\":\"0989012345\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 217,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 71,
+        "logged_at": "2025-09-23 07:20:01",
+        "changes_json": "{\"id\":71,\"lecturer_code\":\"LEC71\",\"full_name\":\"V\\u00f5 Ho\\u00e0ng Ng\\u1ecdc\",\"degree\":\"ThS\",\"email\":\"vohoangngoc@tdmu.edu.vn\",\"phone\":\"0912340987\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 218,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 72,
+        "logged_at": "2025-09-23 07:20:06",
+        "changes_json": "{\"id\":72,\"lecturer_code\":\"LEC72\",\"full_name\":\"Nguy\\u1ec5n V\\u0103n Ph\\u00fac\",\"degree\":\"ThS\",\"email\":\"nguyenvanphuc@tdmu.edu.vn\",\"phone\":\"0923451098\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 219,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 73,
+        "logged_at": "2025-09-23 07:20:06",
+        "changes_json": "{\"id\":73,\"lecturer_code\":\"LEC73\",\"full_name\":\"\\u0110\\u1ed7 Th\\u1ecb Qu\\u1ef3nh\",\"degree\":\"ThS\",\"email\":\"dothiquynh@tdmu.edu.vn\",\"phone\":\"0934562109\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 220,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 74,
+        "logged_at": "2025-09-23 07:20:06",
+        "changes_json": "{\"id\":74,\"lecturer_code\":\"LEC74\",\"full_name\":\"L\\u00fd Minh S\\u01a1n\",\"degree\":\"ThS\",\"email\":\"lyminhson@tdmu.edu.vn\",\"phone\":\"0945673210\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 221,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 75,
+        "logged_at": "2025-09-23 07:20:06",
+        "changes_json": "{\"id\":75,\"lecturer_code\":\"LEC75\",\"full_name\":\"Ph\\u1ea1m Th\\u1ecb Th\\u1ea3o\",\"degree\":\"ThS\",\"email\":\"phamthithao@tdmu.edu.vn\",\"phone\":\"0956784321\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 222,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 76,
+        "logged_at": "2025-09-23 07:20:06",
+        "changes_json": "{\"id\":76,\"lecturer_code\":\"LEC76\",\"full_name\":\"Tr\\u1ea7n V\\u0103n Ti\\u1ebfn\",\"degree\":\"TS\",\"email\":\"tranvantien@tdmu.edu.vn\",\"phone\":\"0967895432\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 223,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 77,
+        "logged_at": "2025-09-23 07:20:06",
+        "changes_json": "{\"id\":77,\"lecturer_code\":\"LEC77\",\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Uy\\u00ean\",\"degree\":\"TS\",\"email\":\"nguyenthiyen@tdmu.edu.vn\",\"phone\":\"0978906543\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 224,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 78,
+        "logged_at": "2025-09-23 07:20:06",
+        "changes_json": "{\"id\":78,\"lecturer_code\":\"LEC78\",\"full_name\":\"Ho\\u00e0ng V\\u0103n Vinh\",\"degree\":\"ThS\",\"email\":\"hoangvanvinh@tdmu.edu.vn\",\"phone\":\"0989017654\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 225,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 79,
+        "logged_at": "2025-09-23 07:20:06",
+        "changes_json": "{\"id\":79,\"lecturer_code\":\"LEC79\",\"full_name\":\"B\\u00f9i Th\\u1ecb Xu\\u00e2n\",\"degree\":\"ThS\",\"email\":\"buithixuan@tdmu.edu.vn\",\"phone\":\"0912348765\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 226,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 80,
+        "logged_at": "2025-09-23 07:20:06",
+        "changes_json": "{\"id\":80,\"lecturer_code\":\"LEC80\",\"full_name\":\"Phan V\\u0103n Y\\u00ean\",\"degree\":\"ThS\",\"email\":\"phanvanyen@tdmu.edu.vn\",\"phone\":\"0923459876\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 227,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 81,
+        "logged_at": "2025-09-23 07:20:06",
+        "changes_json": "{\"id\":81,\"lecturer_code\":\"LEC81\",\"full_name\":\"L\\u00ea Th\\u1ecb \\u00c1nh\",\"degree\":\"ThS\",\"email\":\"lethiang@tdmu.edu.vn\",\"phone\":\"0934560987\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 228,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 92,
+        "logged_at": "2025-09-23 07:20:18",
+        "changes_json": "{\"id\":92,\"lecturer_code\":\"LEC92\",\"full_name\":\"Phan Th\\u1ecb Ly\",\"degree\":\"ThS\",\"email\":\"phanthily@tdmu.edu.vn\",\"phone\":\"0967891098\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 229,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 93,
+        "logged_at": "2025-09-23 07:20:18",
+        "changes_json": "{\"id\":93,\"lecturer_code\":\"LEC93\",\"full_name\":\"L\\u00ea Minh M\\u1ea1nh\",\"degree\":\"ThS\",\"email\":\"leminhmanh@tdmu.edu.vn\",\"phone\":\"0978902109\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 230,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 94,
+        "logged_at": "2025-09-23 07:20:18",
+        "changes_json": "{\"id\":94,\"lecturer_code\":\"LEC94\",\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Ng\\u1ecdc\",\"degree\":\"TS\",\"email\":\"nguyenthihoc@tdmu.edu.vn\",\"phone\":\"0989013210\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 231,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 95,
+        "logged_at": "2025-09-23 07:20:18",
+        "changes_json": "{\"id\":95,\"lecturer_code\":\"LEC95\",\"full_name\":\"Tr\\u1ea7n V\\u0103n Ph\\u00e1t\",\"degree\":\"ThS\",\"email\":\"tranvanphat@tdmu.edu.vn\",\"phone\":\"0912344321\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 232,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 96,
+        "logged_at": "2025-09-23 07:20:18",
+        "changes_json": "{\"id\":96,\"lecturer_code\":\"LEC96\",\"full_name\":\"V\\u00f5 Th\\u1ecb Ph\\u01b0\\u01a1ng\",\"degree\":\"ThS\",\"email\":\"vothiphuong@tdmu.edu.vn\",\"phone\":\"0923455432\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 233,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 97,
+        "logged_at": "2025-09-23 07:20:18",
+        "changes_json": "{\"id\":97,\"lecturer_code\":\"LEC97\",\"full_name\":\"\\u0110\\u1ed7 V\\u0103n Quang\",\"degree\":\"ThS\",\"email\":\"dovanquang@tdmu.edu.vn\",\"phone\":\"0934566543\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 234,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 98,
+        "logged_at": "2025-09-23 07:20:18",
+        "changes_json": "{\"id\":98,\"lecturer_code\":\"LEC98\",\"full_name\":\"L\\u00fd Th\\u1ecb Thanh\",\"degree\":\"ThS\",\"email\":\"lythithanh@tdmu.edu.vn\",\"phone\":\"0945677654\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 235,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 99,
+        "logged_at": "2025-09-23 07:20:18",
+        "changes_json": "{\"id\":99,\"lecturer_code\":\"LEC99\",\"full_name\":\"Ph\\u1ea1m Minh Tu\\u1ea5n\",\"degree\":\"ThS\",\"email\":\"phamminhtuan@tdmu.edu.vn\",\"phone\":\"0956788765\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 236,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 100,
+        "logged_at": "2025-09-23 07:20:18",
+        "changes_json": "{\"id\":100,\"lecturer_code\":\"LEC100\",\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Tuy\\u1ebft\",\"degree\":\"ThS\",\"email\":\"nguyenthituyet@tdmu.edu.vn\",\"phone\":\"0967899876\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 237,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 82,
+        "logged_at": "2025-09-23 07:20:24",
+        "changes_json": "{\"id\":82,\"lecturer_code\":\"LEC82\",\"full_name\":\"Nguy\\u1ec5n Ho\\u00e0ng B\\u00ecnh\",\"degree\":\"ThS\",\"email\":\"nguyenhoangbinh@tdmu.edu.vn\",\"phone\":\"0945671098\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 238,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 83,
+        "logged_at": "2025-09-23 07:20:24",
+        "changes_json": "{\"id\":83,\"lecturer_code\":\"LEC83\",\"full_name\":\"Tr\\u1ea7n Minh C\\u01b0\\u1eddng\",\"degree\":\"ThS\",\"email\":\"tranminhcuong@tdmu.edu.vn\",\"phone\":\"0956782109\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 239,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 84,
+        "logged_at": "2025-09-23 07:20:24",
+        "changes_json": "{\"id\":84,\"lecturer_code\":\"LEC84\",\"full_name\":\"V\\u0169 Th\\u1ecb Di\\u1ec5m\",\"degree\":\"ThS\",\"email\":\"vuthidiem@tdmu.edu.vn\",\"phone\":\"0967893210\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 240,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 85,
+        "logged_at": "2025-09-23 07:20:24",
+        "changes_json": "{\"id\":85,\"lecturer_code\":\"LEC85\",\"full_name\":\"\\u0110inh Minh \\u0110\\u1ee9c\",\"degree\":\"ThS\",\"email\":\"dinhminhduc@tdmu.edu.vn\",\"phone\":\"0978904321\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 241,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 86,
+        "logged_at": "2025-09-23 07:20:24",
+        "changes_json": "{\"id\":86,\"lecturer_code\":\"LEC86\",\"full_name\":\"Ph\\u1ea1m Th\\u1ecb Giang\",\"degree\":\"ThS\",\"email\":\"phamthigiang@tdmu.edu.vn\",\"phone\":\"0989015432\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 242,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 87,
+        "logged_at": "2025-09-23 07:20:24",
+        "changes_json": "{\"id\":87,\"lecturer_code\":\"LEC87\",\"full_name\":\"L\\u00ea V\\u0103n H\\u1ea3i\",\"degree\":\"ThS\",\"email\":\"levanhai@tdmu.edu.vn\",\"phone\":\"0912346543\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 243,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 88,
+        "logged_at": "2025-09-23 07:20:24",
+        "changes_json": "{\"id\":88,\"lecturer_code\":\"LEC88\",\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb H\\u00f2a\",\"degree\":\"ThS\",\"email\":\"nguyenthihoa@tdmu.edu.vn\",\"phone\":\"0923457654\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 244,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 89,
+        "logged_at": "2025-09-23 07:20:24",
+        "changes_json": "{\"id\":89,\"lecturer_code\":\"LEC89\",\"full_name\":\"Tr\\u01b0\\u01a1ng V\\u0103n Khang\",\"degree\":\"ThS\",\"email\":\"truongvankhang@tdmu.edu.vn\",\"phone\":\"0934568765\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 245,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 90,
+        "logged_at": "2025-09-23 07:20:24",
+        "changes_json": "{\"id\":90,\"lecturer_code\":\"LEC90\",\"full_name\":\"Ho\\u00e0ng Th\\u1ecb Ki\\u1ec1u\",\"degree\":\"ThS\",\"email\":\"hoangthikieu@tdmu.edu.vn\",\"phone\":\"0945679876\",\"department_id\":15,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 246,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 91,
+        "logged_at": "2025-09-23 07:20:24",
+        "changes_json": "{\"id\":91,\"lecturer_code\":\"LEC91\",\"full_name\":\"B\\u00f9i V\\u0103n L\\u1ed9c\",\"degree\":\"ThS\",\"email\":\"buivanloc@tdmu.edu.vn\",\"phone\":\"0956780987\",\"department_id\":34,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 247,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 61,
+        "logged_at": "2025-09-23 07:20:30",
+        "changes_json": "{\"id\":61,\"lecturer_code\":\"LEC61\",\"full_name\":\"L\\u00ea Minh Ch\\u00e2u\",\"degree\":\"TS\",\"email\":\"leminhchau@tdmu.edu.vn\",\"phone\":\"0987654321\",\"department_id\":9,\"university_id\":2,\"status_id\":1,\"created_at\":\"2025-09-23\",\"updated_at\":\"2025-09-23\"}"
+    },
+    {
+        "id": 248,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 119,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n Th\\u1ecb B\\u00edch\",\"degree\":\"TS\",\"phone\":\"0912345678\",\"email\":\"tranthibich@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC60\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":119}"
+    },
+    {
+        "id": 249,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 120,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"L\\u00ea Minh Ch\\u00e2u\",\"degree\":\"TS\",\"phone\":\"0987654321\",\"email\":\"leminhchau@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC61\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":120}"
+    },
+    {
+        "id": 250,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 121,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Ph\\u1ea1m V\\u0103n D\\u0169ng\",\"degree\":\"ThS\",\"phone\":\"0901234567\",\"email\":\"phamvandung@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC62\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":121}"
+    },
+    {
+        "id": 251,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 122,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Ho\\u00e0ng Th\\u1ecb H\\u1ea1nh\",\"degree\":\"ThS\",\"phone\":\"0938765432\",\"email\":\"hoangthihanh@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC63\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":122}"
+    },
+    {
+        "id": 252,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 123,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"V\\u0169 Thanh H\\u01b0\\u01a1ng\",\"degree\":\"ThS\",\"phone\":\"0910987654\",\"email\":\"vuthanhhuong@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC64\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":123}"
+    },
+    {
+        "id": 253,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 124,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"\\u0110inh V\\u0103n Kh\\u1ea3i\",\"degree\":\"ThS\",\"phone\":\"0923456789\",\"email\":\"dinhvankhai@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC65\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":124}"
+    },
+    {
+        "id": 254,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 125,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"B\\u00f9i Th\\u1ecb Lan\",\"degree\":\"ThS\",\"phone\":\"0945678901\",\"email\":\"buithilan@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC66\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":125}"
+    },
+    {
+        "id": 255,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 126,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Phan Minh Long\",\"degree\":\"ThS\",\"phone\":\"0956789012\",\"email\":\"phanminhlong@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC67\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":126}"
+    },
+    {
+        "id": 256,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 127,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Mai\",\"degree\":\"ThS\",\"phone\":\"0967890123\",\"email\":\"nguyenthimai@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC68\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":127}"
+    },
+    {
+        "id": 257,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 128,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"L\\u00ea V\\u0103n Nam\",\"degree\":\"ThS\",\"phone\":\"0978901234\",\"email\":\"levannam@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC69\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":128}"
+    },
+    {
+        "id": 258,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 129,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Tr\\u01b0\\u01a1ng Th\\u1ecb Nga\",\"degree\":\"ThS\",\"phone\":\"0989012345\",\"email\":\"truongthinga@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC70\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":129}"
+    },
+    {
+        "id": 259,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 130,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"V\\u00f5 Ho\\u00e0ng Ng\\u1ecdc\",\"degree\":\"ThS\",\"phone\":\"0912340987\",\"email\":\"vohoangngoc@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC71\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":130}"
+    },
+    {
+        "id": 260,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 131,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n V\\u0103n Ph\\u00fac\",\"degree\":\"ThS\",\"phone\":\"0923451098\",\"email\":\"nguyenvanphuc@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC72\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":131}"
+    },
+    {
+        "id": 261,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 132,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"\\u0110\\u1ed7 Th\\u1ecb Qu\\u1ef3nh\",\"degree\":\"ThS\",\"phone\":\"0934562109\",\"email\":\"dothiquynh@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC73\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":132}"
+    },
+    {
+        "id": 262,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 133,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"L\\u00fd Minh S\\u01a1n\",\"degree\":\"ThS\",\"phone\":\"0945673210\",\"email\":\"lyminhson@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC74\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":133}"
+    },
+    {
+        "id": 263,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 134,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Ph\\u1ea1m Th\\u1ecb Th\\u1ea3o\",\"degree\":\"ThS\",\"phone\":\"0956784321\",\"email\":\"phamthithao@tdmu.edu.vn\",\"department_id\":9,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC75\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":134}"
+    },
+    {
+        "id": 264,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 135,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n V\\u0103n Ti\\u1ebfn\",\"degree\":\"TS\",\"phone\":\"0967895432\",\"email\":\"tranvantien@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC76\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":135}"
+    },
+    {
+        "id": 265,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 136,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Uy\\u00ean\",\"degree\":\"TS\",\"phone\":\"0978906543\",\"email\":\"nguyenthiyen@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC77\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":136}"
+    },
+    {
+        "id": 266,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 137,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Ho\\u00e0ng V\\u0103n Vinh\",\"degree\":\"ThS\",\"phone\":\"0989017654\",\"email\":\"hoangvanvinh@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC78\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":137}"
+    },
+    {
+        "id": 267,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 138,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"B\\u00f9i Th\\u1ecb Xu\\u00e2n\",\"degree\":\"ThS\",\"phone\":\"0912348765\",\"email\":\"buithixuan@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC79\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":138}"
+    },
+    {
+        "id": 268,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 139,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Phan V\\u0103n Y\\u00ean\",\"degree\":\"ThS\",\"phone\":\"0923459876\",\"email\":\"phanvanyen@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC80\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":139}"
+    },
+    {
+        "id": 269,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 140,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"L\\u00ea Th\\u1ecb \\u00c1nh\",\"degree\":\"ThS\",\"phone\":\"0934560987\",\"email\":\"lethiang@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC81\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":140}"
+    },
+    {
+        "id": 270,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 141,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Ho\\u00e0ng B\\u00ecnh\",\"degree\":\"ThS\",\"phone\":\"0945671098\",\"email\":\"nguyenhoangbinh@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC82\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":141}"
+    },
+    {
+        "id": 271,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 142,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n Minh C\\u01b0\\u1eddng\",\"degree\":\"ThS\",\"phone\":\"0956782109\",\"email\":\"tranminhcuong@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC83\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":142}"
+    },
+    {
+        "id": 272,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 143,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"V\\u0169 Th\\u1ecb Di\\u1ec5m\",\"degree\":\"ThS\",\"phone\":\"0967893210\",\"email\":\"vuthidiem@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC84\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":143}"
+    },
+    {
+        "id": 273,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 144,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"\\u0110inh Minh \\u0110\\u1ee9c\",\"degree\":\"ThS\",\"phone\":\"0978904321\",\"email\":\"dinhminhduc@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC85\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":144}"
+    },
+    {
+        "id": 274,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 145,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Ph\\u1ea1m Th\\u1ecb Giang\",\"degree\":\"ThS\",\"phone\":\"0989015432\",\"email\":\"phamthigiang@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC86\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":145}"
+    },
+    {
+        "id": 275,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 146,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"L\\u00ea V\\u0103n H\\u1ea3i\",\"degree\":\"ThS\",\"phone\":\"0912346543\",\"email\":\"levanhai@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC87\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":146}"
+    },
+    {
+        "id": 276,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 147,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb H\\u00f2a\",\"degree\":\"ThS\",\"phone\":\"0923457654\",\"email\":\"nguyenthihoa@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC88\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":147}"
+    },
+    {
+        "id": 277,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 148,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Tr\\u01b0\\u01a1ng V\\u0103n Khang\",\"degree\":\"ThS\",\"phone\":\"0934568765\",\"email\":\"truongvankhang@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC89\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":148}"
+    },
+    {
+        "id": 278,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 149,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Ho\\u00e0ng Th\\u1ecb Ki\\u1ec1u\",\"degree\":\"ThS\",\"phone\":\"0945679876\",\"email\":\"hoangthikieu@tdmu.edu.vn\",\"department_id\":15,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC90\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":149}"
+    },
+    {
+        "id": 279,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 150,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"B\\u00f9i V\\u0103n L\\u1ed9c\",\"degree\":\"ThS\",\"phone\":\"0956780987\",\"email\":\"buivanloc@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC91\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":150}"
+    },
+    {
+        "id": 280,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 151,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Phan Th\\u1ecb Ly\",\"degree\":\"ThS\",\"phone\":\"0967891098\",\"email\":\"phanthily@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC92\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":151}"
+    },
+    {
+        "id": 281,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 152,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"L\\u00ea Minh M\\u1ea1nh\",\"degree\":\"ThS\",\"phone\":\"0978902109\",\"email\":\"leminhmanh@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC93\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":152}"
+    },
+    {
+        "id": 282,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 153,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Ng\\u1ecdc\",\"degree\":\"TS\",\"phone\":\"0989013210\",\"email\":\"nguyenthihoc@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC94\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":153}"
+    },
+    {
+        "id": 283,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 154,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n V\\u0103n Ph\\u00e1t\",\"degree\":\"ThS\",\"phone\":\"0912344321\",\"email\":\"tranvanphat@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC95\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":154}"
+    },
+    {
+        "id": 284,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 155,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"V\\u00f5 Th\\u1ecb Ph\\u01b0\\u01a1ng\",\"degree\":\"ThS\",\"phone\":\"0923455432\",\"email\":\"vothiphuong@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC96\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":155}"
+    },
+    {
+        "id": 285,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 156,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"\\u0110\\u1ed7 V\\u0103n Quang\",\"degree\":\"ThS\",\"phone\":\"0934566543\",\"email\":\"dovanquang@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC97\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":156}"
+    },
+    {
+        "id": 286,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 157,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"L\\u00fd Th\\u1ecb Thanh\",\"degree\":\"ThS\",\"phone\":\"0945677654\",\"email\":\"lythithanh@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC98\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":157}"
+    },
+    {
+        "id": 287,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 158,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Ph\\u1ea1m Minh Tu\\u1ea5n\",\"degree\":\"ThS\",\"phone\":\"0956788765\",\"email\":\"phamminhtuan@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC99\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":158}"
+    },
+    {
+        "id": 288,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 159,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Tuy\\u1ebft\",\"degree\":\"ThS\",\"phone\":\"0967899876\",\"email\":\"nguyenthituyet@tdmu.edu.vn\",\"department_id\":34,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC100\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":159}"
+    },
+    {
+        "id": 289,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 160,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Ho\\u00e0ng V\\u0103n V\\u0169\",\"degree\":\"ThS\",\"phone\":\"0978900987\",\"email\":\"hoangvanvu@tdmu.edu.vn\",\"department_id\":36,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC101\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":160}"
+    },
+    {
+        "id": 290,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 161,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n Th\\u1ecb Xu\\u00e2n\",\"degree\":\"ThS\",\"phone\":\"'0989011098\",\"email\":\"tranthixuan@tdmu.edu.vn\",\"department_id\":36,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC102\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":161}"
+    },
+    {
+        "id": 291,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 162,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"B\\u00f9i Minh Y\\u1ebfn\",\"degree\":\"ThS\",\"phone\":\"0912342109\",\"email\":\"buiminhyen@tdmu.edu.vn\",\"department_id\":36,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC103\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":162}"
+    },
+    {
+        "id": 292,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 163,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Phan V\\u0103n Duy\",\"degree\":\"ThS\",\"phone\":\"0923453210\",\"email\":\"phanvanduy@tdmu.edu.vn\",\"department_id\":36,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC104\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":163}"
+    },
+    {
+        "id": 293,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 164,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"L\\u00ea Th\\u1ecb H\\u01b0\\u01a1ng\",\"degree\":\"TS\",\"phone\":\"0934564321\",\"email\":\"lethihuong@tdmu.edu.vn\",\"department_id\":36,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC105\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":164}"
+    },
+    {
+        "id": 294,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 165,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n V\\u0103n C\\u01b0\\u1eddng\",\"degree\":\"ThS\",\"phone\":\"0945675432\",\"email\":\"nguyenvancuong@tdmu.edu.vn\",\"department_id\":36,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC106\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":165}"
+    },
+    {
+        "id": 295,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 166,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Tr\\u1ea7n Th\\u1ecb Lan Anh\",\"degree\":\"ThS\",\"phone\":\"0956786543\",\"email\":\"tranthilananh@tdmu.edu.vn\",\"department_id\":36,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC107\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":166}"
+    },
+    {
+        "id": 296,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 167,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"V\\u00f5 Minh Ho\\u00e0ng\",\"degree\":\"ThS\",\"phone\":\"0967897654\",\"email\":\"vominhhoang@tdmu.edu.vn\",\"department_id\":36,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC108\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":167}"
+    },
+    {
+        "id": 297,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 168,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"\\u0110inh Th\\u1ecb H\\u1ea1nh\",\"degree\":\"ThS\",\"phone\":\"0978908765\",\"email\":\"dinhthihanh@tdmu.edu.vn\",\"department_id\":36,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC109\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":168}"
+    },
+    {
+        "id": 298,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 169,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Ph\\u1ea1m V\\u0103n Kh\\u00e1nh\",\"degree\":\"ThS\",\"phone\":\"0989019876\",\"email\":\"phamvankhanh@tdmu.edu.vn\",\"department_id\":35,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC110\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":169}"
+    },
+    {
+        "id": 299,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 170,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"L\\u00ea Th\\u1ecb Linh\",\"degree\":\"ThS\",\"phone\":\"0912340987\",\"email\":\"lethilinh@tdmu.edu.vn\",\"department_id\":35,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC111\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":170}"
+    },
+    {
+        "id": 300,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 171,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n Ho\\u00e0ng Nam\",\"degree\":\"ThS\",\"phone\":\"0923451098\",\"email\":\"nguyenhoangnam@tdmu.edu.vn\",\"department_id\":35,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC112\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":171}"
+    },
+    {
+        "id": 301,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 172,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Tr\\u01b0\\u01a1ng Th\\u1ecb Oanh\",\"degree\":\"ThS\",\"phone\":\"0934562109\",\"email\":\"truongthioanh@tdmu.edu.vn\",\"department_id\":35,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC113\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":172}"
+    },
+    {
+        "id": 302,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 173,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Ho\\u00e0ng V\\u0103n Qu\\u00fd\",\"degree\":\"TS\",\"phone\":\"0945673210\",\"email\":\"hoangvanquy@tdmu.edu.vn\",\"department_id\":35,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC114\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":173}"
+    },
+    {
+        "id": 303,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 174,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"B\\u00f9i Th\\u1ecb Thanh\",\"degree\":\"ThS\",\"phone\":\"0956784321\",\"email\":\"buithithanh@tdmu.edu.vn\",\"department_id\":35,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC115\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":174}"
+    },
+    {
+        "id": 304,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 175,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Phan Minh Tr\\u00ed\",\"degree\":\"ThS\",\"phone\":\"0967895432\",\"email\":\"phanminhtri@tdmu.edu.vn\",\"department_id\":35,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC116\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":175}"
+    },
+    {
+        "id": 305,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 176,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"L\\u00ea Th\\u1ecb V\\u00e2n\",\"degree\":\"ThS\",\"phone\":\"0978906543\",\"email\":\"lethivan@tdmu.edu.vn\",\"department_id\":35,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC117\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":176}"
+    },
+    {
+        "id": 306,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 177,
+        "logged_at": "2025-09-23 07:20:35",
+        "changes_json": "{\"full_name\":\"Nguy\\u1ec5n V\\u0103n T\\u00e0i\",\"degree\":\"ThS\",\"phone\":\"0989017654\",\"email\":\"nguyenvantai@tdmu.edu.vn\",\"department_id\":35,\"university_id\":2,\"status_id\":8,\"lecturer_code\":\"LEC118\",\"updated_at\":\"2025-09-23 07:20:35\",\"created_at\":\"2025-09-23 07:20:35\",\"id\":177}"
+    },
+    {
+        "id": 307,
+        "user_id": 3,
+        "table_name": "faculties",
+        "action": "create",
+        "entity_id": 31,
+        "logged_at": "2025-12-11 23:52:57",
+        "changes_json": "{\"faculty_name\":\"Khoa Qu\\u1ea3n l\\u00fd t\\u00e0i ch\\u00ednh\",\"status_id\":1,\"university_id\":2,\"updated_at\":\"2025-12-11 23:52:56\",\"created_at\":\"2025-12-11 23:52:56\",\"id\":31}"
+    },
+    {
+        "id": 308,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 178,
+        "logged_at": "2025-12-11 23:57:01",
+        "changes_json": "{\"lecturer_code\":\"LEC41\",\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Anh Th\\u01b0\",\"email\":\"2124802010556@student.tdmi.edu.vn\",\"phone\":\"09938437875\",\"degree\":\"ThS\",\"department_id\":\"2\",\"university_id\":2,\"status_id\":\"8\",\"updated_at\":\"2025-12-11 23:57:01\",\"created_at\":\"2025-12-11 23:57:01\",\"id\":178}"
+    },
+    {
+        "id": 309,
+        "user_id": 3,
+        "table_name": "faculties",
+        "action": "create",
+        "entity_id": 32,
+        "logged_at": "2025-12-12 00:06:36",
+        "changes_json": "{\"faculty_name\":\"Khoa \\u0111\\u00e0o t\\u1ea1o ngh\\u1ec7 thu\\u1eadt\",\"status_id\":1,\"university_id\":2,\"updated_at\":\"2025-12-12 00:06:36\",\"created_at\":\"2025-12-12 00:06:36\",\"id\":32}"
+    },
+    {
+        "id": 310,
+        "user_id": 3,
+        "table_name": "departments",
+        "action": "create",
+        "entity_id": 37,
+        "logged_at": "2025-12-12 00:07:04",
+        "changes_json": "{\"department_code\":\"\\u0110TNT\",\"department_name\":\"Di\\u1ec5n xu\\u1ea5t\",\"faculty_id\":32,\"status_id\":\"1\",\"updated_at\":\"2025-12-12 00:07:04\",\"created_at\":\"2025-12-12 00:07:04\",\"id\":37}"
+    },
+    {
+        "id": 311,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "delete",
+        "entity_id": 178,
+        "logged_at": "2025-12-12 00:07:26",
+        "changes_json": "{\"id\":178,\"lecturer_code\":\"LEC41\",\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Anh Th\\u01b0\",\"degree\":\"ThS\",\"email\":\"2124802010556@student.tdmi.edu.vn\",\"phone\":\"09938437875\",\"department_id\":2,\"university_id\":2,\"status_id\":8,\"max_standard_hours\":600,\"created_at\":\"2025-12-11 23:57:01\",\"updated_at\":\"2025-12-11 23:57:01\"}"
+    },
+    {
+        "id": 312,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 179,
+        "logged_at": "2025-12-12 00:07:50",
+        "changes_json": "{\"lecturer_code\":\"LEC41\",\"full_name\":\"Nguy\\u1ec5n Th\\u1ecb Anh Th\\u01b0\",\"email\":\"2124802010556@student.tdmu.edu.vn\",\"phone\":\"09928382323\",\"degree\":\"ThS\",\"department_id\":\"2\",\"university_id\":2,\"status_id\":\"8\",\"updated_at\":\"2025-12-12 00:07:50\",\"created_at\":\"2025-12-12 00:07:50\",\"id\":179}"
+    },
+    {
+        "id": 313,
+        "user_id": 3,
+        "table_name": "lectures",
+        "action": "create",
+        "entity_id": 180,
+        "logged_at": "2025-12-12 00:22:58",
+        "changes_json": "{\"lecturer_code\":\"LEC42\",\"full_name\":\"H\\u1ed3 Th\\u1ecb B\\u00edch H\\u1ea1nh\",\"email\":\"2124802010694@student.tdmu.edu.vn\",\"phone\":\"0983987334\",\"degree\":\"ThS\",\"department_id\":\"2\",\"university_id\":2,\"status_id\":\"8\",\"updated_at\":\"2025-12-12 00:22:58\",\"created_at\":\"2025-12-12 00:22:58\",\"id\":180}"
+    },
+    {
+        "id": 314,
+        "user_id": 3,
+        "table_name": "universities",
+        "action": "update",
+        "entity_id": 2,
+        "logged_at": "2025-12-12 16:07:45",
+        "changes_json": "{\"logo\":\"logos\\\/1765555665_z7313798945538_5bc59fa685ed8b2a845847391a7b25a8-removebg-preview.png\",\"updated_at\":\"2025-12-12 16:07:45\"}"
+    },
+    {
+        "id": 315,
+        "user_id": 3,
+        "table_name": "universities",
+        "action": "update",
+        "entity_id": 2,
+        "logged_at": "2025-12-12 16:08:14",
+        "changes_json": "{\"logo\":\"logos\\\/1765555694_1758100687_1757944681_thudaumot.png\",\"updated_at\":\"2025-12-12 16:08:14\"}"
+    },
+    {
+        "id": 316,
+        "user_id": 3,
+        "table_name": "faculties",
+        "action": "create",
+        "entity_id": 33,
+        "logged_at": "2025-12-14 03:00:14",
+        "changes_json": "{\"faculty_name\":\"Y D\\u01b0\\u1ee3c\",\"status_id\":1,\"university_id\":2,\"updated_at\":\"2025-12-14 03:00:14\",\"created_at\":\"2025-12-14 03:00:14\",\"id\":33}"
+    },
+    {
+        "id": 317,
+        "user_id": 3,
+        "table_name": "faculties",
+        "action": "create",
+        "entity_id": 34,
+        "logged_at": "2025-12-14 03:00:24",
+        "changes_json": "{\"faculty_name\":\"C\\u00f4ng ngh\\u1ec7 xanh v\\u00e0 b\\u1ec1n v\\u1eef\",\"status_id\":1,\"university_id\":2,\"updated_at\":\"2025-12-14 03:00:24\",\"created_at\":\"2025-12-14 03:00:24\",\"id\":34}"
+    },
+    {
+        "id": 318,
+        "user_id": 3,
+        "table_name": "faculties",
+        "action": "create",
+        "entity_id": 35,
+        "logged_at": "2025-12-14 03:00:33",
+        "changes_json": "{\"faculty_name\":\"C\\u00f4ng nghi\\u1ec7p v\\u0103n h\\u00f3a\",\"status_id\":1,\"university_id\":2,\"updated_at\":\"2025-12-14 03:00:33\",\"created_at\":\"2025-12-14 03:00:33\",\"id\":35}"
+    },
+    {
+        "id": 319,
+        "user_id": 3,
+        "table_name": "departments",
+        "action": "create",
+        "entity_id": 38,
+        "logged_at": "2025-12-14 04:16:48",
+        "changes_json": "{\"department_code\":\"PR999\",\"department_name\":\"Kinh t\\u1ebf h\\u1ecdc\",\"faculty_id\":10,\"status_id\":\"1\",\"updated_at\":\"2025-12-14 04:16:48\",\"created_at\":\"2025-12-14 04:16:48\",\"id\":38}"
+    },
+    {
+        "id": 320,
+        "user_id": 3,
+        "table_name": "departments",
+        "action": "create",
+        "entity_id": 39,
+        "logged_at": "2025-12-14 04:17:07",
+        "changes_json": "{\"department_code\":\"YM432\",\"department_name\":\"Kinh t\\u1ebf ph\\u00e1t tri\\u1ec3n\",\"faculty_id\":10,\"status_id\":\"1\",\"updated_at\":\"2025-12-14 04:17:07\",\"created_at\":\"2025-12-14 04:17:07\",\"id\":39}"
+    },
+    {
+        "id": 321,
+        "user_id": 3,
+        "table_name": "departments",
+        "action": "create",
+        "entity_id": 40,
+        "logged_at": "2025-12-14 04:17:36",
+        "changes_json": "{\"department_code\":\"IE708\",\"department_name\":\"Marketing\",\"faculty_id\":10,\"status_id\":\"1\",\"updated_at\":\"2025-12-14 04:17:36\",\"created_at\":\"2025-12-14 04:17:36\",\"id\":40}"
+    },
+    {
+        "id": 322,
+        "user_id": 3,
+        "table_name": "departments",
+        "action": "create",
+        "entity_id": 41,
+        "logged_at": "2025-12-14 04:17:51",
+        "changes_json": "{\"department_code\":\"PK675\",\"department_name\":\"T\\u00e0i ch\\u00ednh \\u2013 Ng\\u00e2n h\\u00e0ng\",\"faculty_id\":10,\"status_id\":\"1\",\"updated_at\":\"2025-12-14 04:17:51\",\"created_at\":\"2025-12-14 04:17:51\",\"id\":41}"
+    },
+    {
+        "id": 323,
+        "user_id": 3,
+        "table_name": "departments",
+        "action": "create",
+        "entity_id": 42,
+        "logged_at": "2025-12-14 04:18:04",
+        "changes_json": "{\"department_code\":\"AU374\",\"department_name\":\"K\\u1ebf to\\u00e1n\",\"faculty_id\":10,\"status_id\":\"1\",\"updated_at\":\"2025-12-14 04:18:04\",\"created_at\":\"2025-12-14 04:18:04\",\"id\":42}"
+    },
+    {
+        "id": 324,
+        "user_id": 3,
+        "table_name": "departments",
+        "action": "create",
+        "entity_id": 43,
+        "logged_at": "2025-12-14 04:18:16",
+        "changes_json": "{\"department_code\":\"GD350\",\"department_name\":\"Th\\u01b0\\u01a1ng m\\u1ea1i \\u0111i\\u1ec7n t\\u1eed\",\"faculty_id\":10,\"status_id\":\"1\",\"updated_at\":\"2025-12-14 04:18:16\",\"created_at\":\"2025-12-14 04:18:16\",\"id\":43}"
+    }
+]
